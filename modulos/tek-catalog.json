@@ -13,7 +13,7 @@
     "tipo": "github",
     "detalhe": "Lido via API do GitHub: docs/BACKLOG.md, docs/DUVIDAS.md e PRs mesclados. Só entram contagens, títulos curtos e datas."
   },
-  "status": "atencao",
+  "status": "parado",
   "saude": {
     "motivo": "Entrega em 01/11/2026."
   },
@@ -26,7 +26,7 @@
       "url": "https://github.com/SamAlencar/tek-catalog",
       "descricao": "Catálogo Tekto de materiais da construção civil com IFC 4.3",
       "status": "ativo",
-      "saude": "atencao",
+      "saude": "parado",
       "saude_motivo": "Entrega em 01/11/2026.",
       "progresso": {
         "feitos": 9,
@@ -34,7 +34,7 @@
         "percentual": 28.1
       },
       "ultima_atividade": "2026-11-01T11:15:00-03:00",
-      "nota": "Ritmo planejado: 1 tarefa/dia. Previsão de término: 2026-12-24.",
+      "nota": "Ritmo planejado: 1 tarefa/dia. Previsão de término: 2026-12-25.",
       "frentes": [
         {
           "nome": "Etapas",
@@ -73,7 +73,7 @@
     {
       "id": "catalog-previsao",
       "titulo": "Previsão de término no ritmo planejado — Tek Catalog",
-      "data": "2026-12-24",
+      "data": "2026-12-25",
       "projeto_id": "catalog",
       "tipo": "previsao"
     }

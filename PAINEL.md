@@ -90,7 +90,7 @@ Rotinas:
 
 Prazos:
 
-- 21/02/2027 — Previsão de término no ritmo planejado — Tekto Calc
+- 22/02/2027 — Previsão de término no ritmo planejado — Tekto Calc
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 2 trechos omitidos pelo filtro público.
@@ -113,7 +113,7 @@ Rotinas:
 
 Prazos:
 
-- 18/01/2027 — Previsão de término no ritmo planejado — Tekto Docs
+- 19/01/2027 — Previsão de término no ritmo planejado — Tekto Docs
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 2 trechos omitidos pelo filtro público.
@@ -136,7 +136,7 @@ Rotinas:
 
 Prazos:
 
-- 20/02/2027 — Previsão de término no ritmo planejado — Tekto Model
+- 21/02/2027 — Previsão de término no ritmo planejado — Tekto Model
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 2 trechos omitidos pelo filtro público.
@@ -159,7 +159,7 @@ Rotinas:
 
 Prazos:
 
-- 13/01/2027 — Previsão de término no ritmo planejado — Tekto Studio
+- 14/01/2027 — Previsão de término no ritmo planejado — Tekto Studio
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 2 trechos omitidos pelo filtro público.
@@ -182,7 +182,7 @@ Rotinas:
 
 Prazos:
 
-- 11/03/2027 — Previsão de término no ritmo planejado — Tek Team
+- 12/03/2027 — Previsão de término no ritmo planejado — Tek Team
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 2 trechos omitidos pelo filtro público.
@@ -205,12 +205,12 @@ Rotinas:
 
 Prazos:
 
-- 09/02/2027 — Previsão de término no ritmo planejado — Tek Hunter
+- 10/02/2027 — Previsão de término no ritmo planejado — Tek Hunter
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 2 trechos omitidos pelo filtro público.
 
-### Tek Catalog · Eng/Tek · atenção
+### Tek Catalog · Eng/Tek · parado
 
 Tek Catalog — 9 de 32 tarefas concluídas (28,1%). 17 dúvidas de backlog abertas.
 
@@ -220,7 +220,7 @@ Entrega em 01/11/2026.
 
 | Projeto | Saúde | Progresso | Última atividade |
 | --- | --- | --- | --- |
-| Tek Catalog | atenção | 9/32 (28,1%) | 01/11/2026 |
+| Tek Catalog | parado | 9/32 (28,1%) | 01/11/2026 |
 
 Rotinas:
 
@@ -228,7 +228,7 @@ Rotinas:
 
 Prazos:
 
-- 24/12/2026 — Previsão de término no ritmo planejado — Tek Catalog
+- 25/12/2026 — Previsão de término no ritmo planejado — Tek Catalog
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 2 trechos omitidos pelo filtro público.
@@ -251,7 +251,7 @@ Rotinas:
 
 Prazos:
 
-- 10/01/2027 — Previsão de término no ritmo planejado — Tek Token
+- 11/01/2027 — Previsão de término no ritmo planejado — Tek Token
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 2 trechos omitidos pelo filtro público.
@@ -290,7 +290,7 @@ Fonte: github. Atualizado em: 30/10/2026.
 
 > Só entram contagem e títulos de tarefa filtrados. Esta frente não leva valor, cliente nem conteúdo interno.
 
-### Dark Channel · Dar · atenção
+### Dark Channel · Dar · parado
 
 Repositórios visíveis: dark-channel-playbook. Entram só metadados e títulos de commits já filtrados; arquivos e issues não entram no painel.
 
@@ -300,7 +300,7 @@ Saúde pelo push mais recente (01/11/2026).
 
 | Projeto | Saúde | Progresso | Última atividade |
 | --- | --- | --- | --- |
-| dark-channel-playbook | atenção | sem contagem | 01/11/2026 |
+| dark-channel-playbook | parado | sem contagem | 01/11/2026 |
 
 > Issues e arquivos não são lidos. Esta frente não leva valor, cliente nem conteúdo interno.
 
