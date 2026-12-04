@@ -7,13 +7,13 @@
     "nome": "Vix",
     "papel": "Operação da VTX, empresa de TI tocada por agentes"
   },
-  "resumo": "Criação da base de conhecimento e documentação de diretrizes. 109 de 233 tarefas concluídas. A rotina diária tem registro em 27/11/2026.",
+  "resumo": "Criação da base de conhecimento e documentação de diretrizes. 110 de 234 tarefas concluídas. A rotina diária tem registro em 27/11/2026.",
   "exemplo": false,
   "fonte": {
     "tipo": "github",
     "detalhe": "Lido via API em SamAlencar/vtx-core/backlog (projeto.yaml e diários). Só entram id, título, área, fase e status."
   },
-  "status": "saudavel",
+  "status": "atencao",
   "saude": {
     "motivo": "Rotina diária em 27/11/2026."
   },
@@ -26,12 +26,12 @@
       "url": "https://github.com/SamAlencar/vtx-core",
       "descricao": "Criação da base de conhecimento e documentação de diretrizes",
       "status": "ativo",
-      "saude": "saudavel",
+      "saude": "atencao",
       "saude_motivo": "Rotina diária em 27/11/2026.",
       "progresso": {
-        "feitos": 109,
-        "total": 233,
-        "percentual": 46.8
+        "feitos": 110,
+        "total": 234,
+        "percentual": 47.0
       },
       "ultima_atividade": "2026-11-27T12:00:00-03:00",
       "nota": "Tarefas de construir a fila de aprovação não entram como pedido ao Samuel.",
@@ -62,9 +62,9 @@
         },
         {
           "nome": "Primeiros clientes",
-          "feitos": 5,
-          "total": 19,
-          "percentual": 26.3
+          "feitos": 6,
+          "total": 20,
+          "percentual": 30.0
         },
         {
           "nome": "Plataforma de acompanhamento (projeto interno)",
@@ -123,8 +123,8 @@
           "texto": "Build técnico do site da VTX"
         },
         {
-          "id": "VTX-199",
-          "texto": "Pacote técnico de manutenção, SLA e suporte"
+          "id": "VTX-200",
+          "texto": "Módulos reutilizáveis extraídos do med-hub"
         }
       ]
     }
@@ -184,6 +184,12 @@
       "link": null
     },
     {
+      "quando": "2026-11-27T12:00:00-03:00",
+      "resumo": "Concluiu VTX-199 — Pacote técnico de manutenção, SLA e suporte",
+      "projeto_id": "vtx-core",
+      "link": null
+    },
+    {
       "quando": "2026-11-26T12:00:00-03:00",
       "resumo": "Concluiu VTX-210 — Regras do Cursor de engenharia e de agentes no template web",
       "projeto_id": "vtx-core",
@@ -204,12 +210,6 @@
     {
       "quando": "2026-11-26T12:00:00-03:00",
       "resumo": "Concluiu VTX-211 — Fluxo ponta a ponta de referência no template web",
-      "projeto_id": "vtx-core",
-      "link": null
-    },
-    {
-      "quando": "2026-11-26T12:00:00-03:00",
-      "resumo": "Concluiu VTX-178 — Suíte de evals mínima com portão no CI",
       "projeto_id": "vtx-core",
       "link": null
     }
