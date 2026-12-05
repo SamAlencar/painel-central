@@ -256,21 +256,21 @@ Prazos:
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 2 trechos omitidos pelo filtro público.
 
-### VTX · Vix · atenção
+### VTX · Vix · saudável
 
-Criação da base de conhecimento e documentação de diretrizes. 110 de 234 tarefas concluídas. A rotina diária tem registro em 27/11/2026.
+Criação da base de conhecimento e documentação de diretrizes. 117 de 235 tarefas concluídas. A rotina diária tem registro em 05/12/2026.
 
-Fonte: github. Atualizado em: 27/11/2026.
+Fonte: github. Atualizado em: 05/12/2026.
 
-Rotina diária em 27/11/2026.
+Rotina diária em 05/12/2026.
 
 | Projeto | Saúde | Progresso | Última atividade |
 | --- | --- | --- | --- |
-| VTX Core | atenção | 110/234 (47%) | 27/11/2026 |
+| VTX Core | saudável | 117/235 (49,8%) | 05/12/2026 |
 
 Rotinas:
 
-- Backlog diário da VTX — diária — última 27/11/2026 — atrasada
+- Backlog diário da VTX — diária — última 05/12/2026 — em dia
 
 > Nenhum item do backlog está marcado como aprovação pendente do Samuel.
 
