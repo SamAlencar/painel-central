@@ -7,7 +7,7 @@
     "nome": "Vix",
     "papel": "Operação da VTX, empresa de TI tocada por agentes"
   },
-  "resumo": "Criação da base de conhecimento e documentação de diretrizes. 126 de 235 tarefas concluídas. A rotina diária tem registro em 06/12/2026.",
+  "resumo": "Criação da base de conhecimento e documentação de diretrizes. 127 de 235 tarefas concluídas. A rotina diária tem registro em 06/12/2026.",
   "exemplo": false,
   "fonte": {
     "tipo": "github",
@@ -29,9 +29,9 @@
       "saude": "saudavel",
       "saude_motivo": "Rotina diária em 06/12/2026.",
       "progresso": {
-        "feitos": 126,
+        "feitos": 127,
         "total": 235,
-        "percentual": 53.6
+        "percentual": 54.0
       },
       "ultima_atividade": "2026-12-06T12:00:00-03:00",
       "nota": "Tarefas de construir a fila de aprovação não entram como pedido ao Samuel.",
@@ -62,9 +62,9 @@
         },
         {
           "nome": "Primeiros clientes",
-          "feitos": 10,
+          "feitos": 11,
           "total": 20,
-          "percentual": 50.0
+          "percentual": 55.0
         },
         {
           "nome": "Plataforma de acompanhamento (projeto interno)",
@@ -172,6 +172,12 @@
       "link": null
     },
     {
+      "quando": "2026-12-06T12:00:00-03:00",
+      "resumo": "Concluiu VTX-232 — Rota GET /api/health no template web-next",
+      "projeto_id": "vtx-core",
+      "link": null
+    },
+    {
       "quando": "2026-12-05T12:00:00-03:00",
       "resumo": "Concluiu VTX-208 — Tratar o alerta de npm audit do template web-next (postcss no Next)",
       "projeto_id": "vtx-core",
@@ -204,12 +210,6 @@
     {
       "quando": "2026-12-04T12:00:00-03:00",
       "resumo": "Concluiu VTX-217 — e2e no CI do template web",
-      "projeto_id": "vtx-core",
-      "link": null
-    },
-    {
-      "quando": "2026-12-04T12:00:00-03:00",
-      "resumo": "Concluiu VTX-220 — Padrão assíncrono de consumo de agente",
       "projeto_id": "vtx-core",
       "link": null
     }
