@@ -7,7 +7,7 @@
     "nome": "Vix",
     "papel": "Operação da VTX, empresa de TI tocada por agentes"
   },
-  "resumo": "Criação da base de conhecimento e documentação de diretrizes. 127 de 235 tarefas concluídas. A rotina diária tem registro em 06/12/2026.",
+  "resumo": "Criação da base de conhecimento e documentação de diretrizes. 129 de 235 tarefas concluídas. A rotina diária tem registro em 06/12/2026.",
   "exemplo": false,
   "fonte": {
     "tipo": "github",
@@ -29,9 +29,9 @@
       "saude": "saudavel",
       "saude_motivo": "Rotina diária em 06/12/2026.",
       "progresso": {
-        "feitos": 127,
+        "feitos": 129,
         "total": 235,
-        "percentual": 54.0
+        "percentual": 54.9
       },
       "ultima_atividade": "2026-12-06T12:00:00-03:00",
       "nota": "Tarefas de construir a fila de aprovação não entram como pedido ao Samuel.",
@@ -62,9 +62,9 @@
         },
         {
           "nome": "Primeiros clientes",
-          "feitos": 11,
+          "feitos": 13,
           "total": 20,
-          "percentual": 55.0
+          "percentual": 65.0
         },
         {
           "nome": "Plataforma de acompanhamento (projeto interno)",
@@ -178,6 +178,18 @@
       "link": null
     },
     {
+      "quando": "2026-12-06T12:00:00-03:00",
+      "resumo": "Concluiu VTX-233 — Monitor de disponibilidade gratuito configurado no template web",
+      "projeto_id": "vtx-core",
+      "link": null
+    },
+    {
+      "quando": "2026-12-06T12:00:00-03:00",
+      "resumo": "Concluiu VTX-231 — Alinhar o rollback do devops-sre.md ao padrão Cloudflare Pages",
+      "projeto_id": "vtx-core",
+      "link": null
+    },
+    {
       "quando": "2026-12-05T12:00:00-03:00",
       "resumo": "Concluiu VTX-208 — Tratar o alerta de npm audit do template web-next (postcss no Next)",
       "projeto_id": "vtx-core",
@@ -198,18 +210,6 @@
     {
       "quando": "2026-12-05T12:00:00-03:00",
       "resumo": "Concluiu VTX-031 — LGPD e compliance",
-      "projeto_id": "vtx-core",
-      "link": null
-    },
-    {
-      "quando": "2026-12-04T12:00:00-03:00",
-      "resumo": "Concluiu VTX-216 — Estado e memória de sessão do agente",
-      "projeto_id": "vtx-core",
-      "link": null
-    },
-    {
-      "quando": "2026-12-04T12:00:00-03:00",
-      "resumo": "Concluiu VTX-217 — e2e no CI do template web",
       "projeto_id": "vtx-core",
       "link": null
     }
