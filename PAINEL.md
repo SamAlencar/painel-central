@@ -270,7 +270,7 @@ Rotina diária em 07/12/2026.
 
 Rotinas:
 
-- Backlog diário da VTX — diária — última 07/12/2026 — em dia
+- Backlog diário da VTX — diária — última 07/12/2026 — atrasada
 
 > Nenhum item do backlog está marcado como aprovação pendente do Samuel.
 
