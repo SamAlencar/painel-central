@@ -7,7 +7,7 @@
     "nome": "Bil",
     "papel": "Produtos e operação da 4med.co"
   },
-  "resumo": "Repositório ativo: 4medco-base-conhecimento. 10 de 18 tarefas da etapa 4 concluídas (55,6%). Em espera: 4medco-platform, 4medco-website.",
+  "resumo": "Repositório ativo: 4medco-base-conhecimento. 10 de 18 tarefas da etapa 4 concluídas (55,6%). Em espera: 4medco-med-hub, 4medco-platform, 4medco-website.",
   "exemplo": false,
   "fonte": {
     "tipo": "github",
@@ -17,7 +17,7 @@
   "saude": {
     "motivo": "Último push em 30/10/2026."
   },
-  "atualizado_em": "2026-10-30T12:22:08+00:00",
+  "atualizado_em": "2026-12-12T15:35:49+00:00",
   "projetos": [
     {
       "id": "4medco-base-conhecimento",
@@ -63,6 +63,21 @@
       ]
     },
     {
+      "id": "4medco-med-hub",
+      "nome": "4medco-med-hub",
+      "repo": "SamAlencar/4medco-med-hub",
+      "url": "https://github.com/SamAlencar/4medco-med-hub",
+      "descricao": "med-hub (4med.co): piloto interno da VTX, refeito do zero (ver vtx-core/projects/med-hub)",
+      "status": "pausado",
+      "saude": "planejado",
+      "saude_motivo": "Em espera. Último push em 12/12/2026.",
+      "progresso": null,
+      "ultima_atividade": "2026-12-12T15:35:49+00:00",
+      "nota": "Em espera; só metadados.",
+      "frentes": [],
+      "destaques": []
+    },
+    {
       "id": "4medco-platform",
       "nome": "4medco-platform",
       "repo": "SamAlencar/4medco-platform",
@@ -97,6 +112,12 @@
   "rotinas": [],
   "aguardando_samuel": [],
   "atividade": [
+    {
+      "quando": "2026-12-12T11:32:58+00:00",
+      "resumo": "4medco-med-hub: Bootstrap do med-hub pelo template web da VTX (VTX-197)",
+      "projeto_id": "4medco-med-hub",
+      "link": "https://github.com/SamAlencar/4medco-med-hub"
+    },
     {
       "quando": "2026-10-30T12:22:06+00:00",
       "resumo": "4medco-base-conhecimento: Etapa 4, T10: NFS-e de plantão e retenções (Emissor Nacional obrigatório para o Simples a partir de 01/11/2026, código 04.01.01; IRRF 1,5%, CSRF 4,65%, INSS 11% na cessão e dispensas do art. 115 da I…",
@@ -162,18 +183,16 @@
       "resumo": "4medco-website: feat: adicionar serviÃ§o Stripe para checkout",
       "projeto_id": "4medco-website",
       "link": "https://github.com/SamAlencar/4medco-website"
-    },
-    {
-      "quando": "2025-12-19T03:34:35+00:00",
-      "resumo": "4medco-website: chore: adicionar componentes UI base (toast, sonner)",
-      "projeto_id": "4medco-website",
-      "link": "https://github.com/SamAlencar/4medco-website"
     }
   ],
   "links": [
     {
       "rotulo": "4medco-base-conhecimento",
       "url": "https://github.com/SamAlencar/4medco-base-conhecimento"
+    },
+    {
+      "rotulo": "4medco-med-hub",
+      "url": "https://github.com/SamAlencar/4medco-med-hub"
     },
     {
       "rotulo": "4medco-platform",

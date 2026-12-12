@@ -7,7 +7,7 @@
     "nome": "Vix",
     "papel": "Operação da VTX, empresa de TI tocada por agentes"
   },
-  "resumo": "Criação da base de conhecimento e documentação de diretrizes. 143 de 236 tarefas concluídas. A rotina diária tem registro em 11/12/2026.",
+  "resumo": "Criação da base de conhecimento e documentação de diretrizes. 154 de 276 tarefas concluídas. A rotina diária tem registro em 12/12/2026.",
   "exemplo": false,
   "fonte": {
     "tipo": "github",
@@ -15,9 +15,9 @@
   },
   "status": "saudavel",
   "saude": {
-    "motivo": "Rotina diária em 11/12/2026."
+    "motivo": "Rotina diária em 12/12/2026."
   },
-  "atualizado_em": "2026-12-11T12:00:00-03:00",
+  "atualizado_em": "2026-12-12T12:00:00-03:00",
   "projetos": [
     {
       "id": "vtx-core",
@@ -27,20 +27,26 @@
       "descricao": "Criação da base de conhecimento e documentação de diretrizes",
       "status": "ativo",
       "saude": "saudavel",
-      "saude_motivo": "Rotina diária em 11/12/2026.",
+      "saude_motivo": "Rotina diária em 12/12/2026.",
       "progresso": {
-        "feitos": 143,
-        "total": 236,
-        "percentual": 60.6
+        "feitos": 154,
+        "total": 276,
+        "percentual": 55.8
       },
-      "ultima_atividade": "2026-12-11T12:00:00-03:00",
+      "ultima_atividade": "2026-12-12T12:00:00-03:00",
       "nota": "Tarefas de construir a fila de aprovação não entram como pedido ao Samuel.",
       "frentes": [
         {
           "nome": "Catálogo de ferramentas",
           "feitos": 31,
+          "total": 39,
+          "percentual": 79.5
+        },
+        {
+          "nome": "Integração com Cursor e VS Code e operação",
+          "feitos": 21,
           "total": 36,
-          "percentual": 86.1
+          "percentual": 58.3
         },
         {
           "nome": "Capacidades para o piloto plataforma-projetos",
@@ -49,34 +55,40 @@
           "percentual": 52.8
         },
         {
-          "nome": "Integração com o Cursor e operação",
-          "feitos": 12,
-          "total": 25,
-          "percentual": 48.0
-        },
-        {
           "nome": "Processo e operação de agentes",
           "feitos": 21,
-          "total": 23,
-          "percentual": 91.3
+          "total": 30,
+          "percentual": 70.0
         },
         {
           "nome": "Primeiros clientes",
-          "feitos": 15,
-          "total": 20,
-          "percentual": 75.0
+          "feitos": 17,
+          "total": 25,
+          "percentual": 68.0
         },
         {
           "nome": "Plataforma de acompanhamento (projeto interno)",
           "feitos": 3,
-          "total": 19,
-          "percentual": 15.8
+          "total": 20,
+          "percentual": 15.0
         },
         {
           "nome": "Consolidação e validação",
           "feitos": 6,
-          "total": 16,
-          "percentual": 37.5
+          "total": 20,
+          "percentual": 30.0
+        },
+        {
+          "nome": "Segurança e operação",
+          "feitos": 8,
+          "total": 13,
+          "percentual": 61.5
+        },
+        {
+          "nome": "Arsenal de scripts e papéis administrativos",
+          "feitos": 1,
+          "total": 11,
+          "percentual": 9.1
         },
         {
           "nome": "Diretrizes por papel",
@@ -91,40 +103,28 @@
           "percentual": 100.0
         },
         {
-          "nome": "Segurança e operação",
-          "feitos": 8,
-          "total": 9,
-          "percentual": 88.9
-        },
-        {
-          "nome": "Arsenal de scripts e papéis administrativos",
-          "feitos": 1,
-          "total": 9,
-          "percentual": 11.1
-        },
-        {
           "nome": "Templates de artefatos",
           "feitos": 4,
-          "total": 8,
-          "percentual": 50.0
+          "total": 9,
+          "percentual": 44.4
         }
       ],
       "destaques": [
         {
-          "id": "VTX-197",
-          "texto": "med-hub: tarefas de entrega e repositório do piloto"
-        },
-        {
           "id": "VTX-204",
           "texto": "Build técnico do site da VTX"
+        },
+        {
+          "id": "VTX-249",
+          "texto": "Painel-central: monitoramento de atualização e alerta de parada"
         },
         {
           "id": "VTX-200",
           "texto": "Módulos reutilizáveis extraídos do med-hub"
         },
         {
-          "id": "VTX-201",
-          "texto": "Template de site/landing"
+          "id": "VTX-203",
+          "texto": "Template de app Expo (só quando houver cliente de app)"
         }
       ]
     }
@@ -134,7 +134,7 @@
     {
       "nome": "Backlog diário da VTX",
       "frequencia": "diária",
-      "ultima_execucao": "2026-12-11T12:00:00-03:00",
+      "ultima_execucao": "2026-12-12T12:00:00-03:00",
       "status": "em_dia",
       "nota": "Conclusões do dia no backlog público."
     }
@@ -142,74 +142,74 @@
   "aguardando_samuel": [],
   "atividade": [
     {
+      "quando": "2026-12-12T12:00:00-03:00",
+      "resumo": "Concluiu VTX-236 — Regras de assuntos e stacks no repositório do cliente",
+      "projeto_id": "vtx-core",
+      "link": null
+    },
+    {
+      "quando": "2026-12-12T12:00:00-03:00",
+      "resumo": "Concluiu VTX-237 — VS Code: fonte única e mapa Cursor para Copilot, sem duplicar regras",
+      "projeto_id": "vtx-core",
+      "link": null
+    },
+    {
+      "quando": "2026-12-12T12:00:00-03:00",
+      "resumo": "Concluiu VTX-197 — med-hub: tarefas de entrega e repositório do piloto",
+      "projeto_id": "vtx-core",
+      "link": null
+    },
+    {
+      "quando": "2026-12-12T12:00:00-03:00",
+      "resumo": "Concluiu VTX-238 — VS Code: instruções globais e por caminho (.github/muse-instructions.md e instructions/)",
+      "projeto_id": "vtx-core",
+      "link": null
+    },
+    {
+      "quando": "2026-12-12T12:00:00-03:00",
+      "resumo": "Concluiu VTX-239 — VS Code: prompt files dos fluxos repetíveis (.github/prompts/)",
+      "projeto_id": "vtx-core",
+      "link": null
+    },
+    {
+      "quando": "2026-12-12T12:00:00-03:00",
+      "resumo": "Concluiu VTX-201 — Template de site/landing",
+      "projeto_id": "vtx-core",
+      "link": null
+    },
+    {
+      "quando": "2026-12-12T12:00:00-03:00",
+      "resumo": "Concluiu VTX-240 — VS Code: skills e agentes por papel (.github/skills/ e .github/agents/)",
+      "projeto_id": "vtx-core",
+      "link": null
+    },
+    {
+      "quando": "2026-12-12T12:00:00-03:00",
+      "resumo": "Concluiu VTX-241 — VS Code: hooks de guardrail e MCP sem segredo (.github/hooks/ e .vscode/mcp.json)",
+      "projeto_id": "vtx-core",
+      "link": null
+    },
+    {
+      "quando": "2026-12-12T12:00:00-03:00",
+      "resumo": "Concluiu VTX-242 — VS Code: espelho no cliente via templates/projeto e sincronizar_regras",
+      "projeto_id": "vtx-core",
+      "link": null
+    },
+    {
+      "quando": "2026-12-12T12:00:00-03:00",
+      "resumo": "Concluiu VTX-243 — VS Code: paridade Cursor x Copilot no CI",
+      "projeto_id": "vtx-core",
+      "link": null
+    },
+    {
+      "quando": "2026-12-12T12:00:00-03:00",
+      "resumo": "Concluiu VTX-244 — VS Code: piloto de uso real e guia de operação",
+      "projeto_id": "vtx-core",
+      "link": null
+    },
+    {
       "quando": "2026-12-11T12:00:00-03:00",
       "resumo": "Concluiu VTX-191 — Validar o hook pre-commit de gitleaks no CI",
-      "projeto_id": "vtx-core",
-      "link": null
-    },
-    {
-      "quando": "2026-12-11T12:00:00-03:00",
-      "resumo": "Concluiu VTX-226 — Autenticação e limite de taxa na rota de agentes",
-      "projeto_id": "vtx-core",
-      "link": null
-    },
-    {
-      "quando": "2026-12-11T12:00:00-03:00",
-      "resumo": "Concluiu VTX-038 — Template de relatório diário e de sprint",
-      "projeto_id": "vtx-core",
-      "link": null
-    },
-    {
-      "quando": "2026-12-11T12:00:00-03:00",
-      "resumo": "Concluiu VTX-235 — Recuperar jobs de agente presos em processando",
-      "projeto_id": "vtx-core",
-      "link": null
-    },
-    {
-      "quando": "2026-12-11T12:00:00-03:00",
-      "resumo": "Concluiu VTX-234 — Essencial e Evolução com SLA de 1ª resposta igual",
-      "projeto_id": "vtx-core",
-      "link": null
-    },
-    {
-      "quando": "2026-12-11T12:00:00-03:00",
-      "resumo": "Concluiu VTX-202 — Template de API",
-      "projeto_id": "vtx-core",
-      "link": null
-    },
-    {
-      "quando": "2026-12-11T12:00:00-03:00",
-      "resumo": "Concluiu VTX-057 — Regras por assunto com globs: testes e APIs",
-      "projeto_id": "vtx-core",
-      "link": null
-    },
-    {
-      "quando": "2026-12-11T12:00:00-03:00",
-      "resumo": "Concluiu VTX-058 — Regras por assunto com globs: frontend/mobile e segurança",
-      "projeto_id": "vtx-core",
-      "link": null
-    },
-    {
-      "quando": "2026-12-11T12:00:00-03:00",
-      "resumo": "Concluiu VTX-138 — Regras comuns e por stack em .cursor/rules a partir do ECC",
-      "projeto_id": "vtx-core",
-      "link": null
-    },
-    {
-      "quando": "2026-12-11T12:00:00-03:00",
-      "resumo": "Concluiu VTX-148 — Orquestração de LLM: roteamento por modelo, streaming e fallback",
-      "projeto_id": "vtx-core",
-      "link": null
-    },
-    {
-      "quando": "2026-12-11T12:00:00-03:00",
-      "resumo": "Concluiu VTX-060 — Template de repositório de projeto",
-      "projeto_id": "vtx-core",
-      "link": null
-    },
-    {
-      "quando": "2026-12-11T12:00:00-03:00",
-      "resumo": "Concluiu VTX-061 — Sincronização de regras e script de bootstrap de projetos",
       "projeto_id": "vtx-core",
       "link": null
     }
