@@ -7,7 +7,7 @@
     "nome": "Vix",
     "papel": "Operação da VTX, empresa de TI tocada por agentes"
   },
-  "resumo": "Criação da base de conhecimento e documentação de diretrizes. 154 de 276 tarefas concluídas. A rotina diária tem registro em 12/12/2026.",
+  "resumo": "Criação da base de conhecimento e documentação de diretrizes. 155 de 293 tarefas concluídas. A rotina diária tem registro em 12/12/2026.",
   "exemplo": false,
   "fonte": {
     "tipo": "github",
@@ -29,24 +29,24 @@
       "saude": "saudavel",
       "saude_motivo": "Rotina diária em 12/12/2026.",
       "progresso": {
-        "feitos": 154,
-        "total": 276,
-        "percentual": 55.8
+        "feitos": 155,
+        "total": 293,
+        "percentual": 52.9
       },
       "ultima_atividade": "2026-12-12T12:00:00-03:00",
       "nota": "Tarefas de construir a fila de aprovação não entram como pedido ao Samuel.",
       "frentes": [
         {
+          "nome": "Integração com Cursor e VS Code e operação",
+          "feitos": 21,
+          "total": 40,
+          "percentual": 52.5
+        },
+        {
           "nome": "Catálogo de ferramentas",
           "feitos": 31,
           "total": 39,
           "percentual": 79.5
-        },
-        {
-          "nome": "Integração com Cursor e VS Code e operação",
-          "feitos": 21,
-          "total": 36,
-          "percentual": 58.3
         },
         {
           "nome": "Capacidades para o piloto plataforma-projetos",
@@ -57,14 +57,20 @@
         {
           "nome": "Processo e operação de agentes",
           "feitos": 21,
-          "total": 30,
-          "percentual": 70.0
+          "total": 34,
+          "percentual": 61.8
         },
         {
           "nome": "Primeiros clientes",
           "feitos": 17,
-          "total": 25,
-          "percentual": 68.0
+          "total": 26,
+          "percentual": 65.4
+        },
+        {
+          "nome": "Consolidação e validação",
+          "feitos": 6,
+          "total": 22,
+          "percentual": 27.3
         },
         {
           "nome": "Plataforma de acompanhamento (projeto interno)",
@@ -73,16 +79,10 @@
           "percentual": 15.0
         },
         {
-          "nome": "Consolidação e validação",
-          "feitos": 6,
-          "total": 20,
-          "percentual": 30.0
-        },
-        {
           "nome": "Segurança e operação",
           "feitos": 8,
-          "total": 13,
-          "percentual": 61.5
+          "total": 19,
+          "percentual": 42.1
         },
         {
           "nome": "Arsenal de scripts e papéis administrativos",
@@ -161,7 +161,7 @@
     },
     {
       "quando": "2026-12-12T12:00:00-03:00",
-      "resumo": "Concluiu VTX-238 — VS Code: instruções globais e por caminho (.github/muse-instructions.md e instructions/)",
+      "resumo": "Concluiu VTX-238 — VS Code: instruções globais e por caminho (.github/copilot-instructions.md e instructions/)",
       "projeto_id": "vtx-core",
       "link": null
     },
@@ -185,31 +185,31 @@
     },
     {
       "quando": "2026-12-12T12:00:00-03:00",
-      "resumo": "Concluiu VTX-241 — VS Code: hooks de guardrail e MCP sem segredo (.github/hooks/ e .vscode/mcp.json)",
+      "resumo": "Concluiu VTX-241 — VS Code: hooks determinísticos e MCP com menor privilégio (.github/hooks/ e .vscode/mcp.json)",
       "projeto_id": "vtx-core",
       "link": null
     },
     {
       "quando": "2026-12-12T12:00:00-03:00",
-      "resumo": "Concluiu VTX-242 — VS Code: espelho no cliente via templates/projeto e sincronizar_regras",
+      "resumo": "Concluiu VTX-242 — VS Code no repositório do cliente: template, bootstrap e ressincronização",
       "projeto_id": "vtx-core",
       "link": null
     },
     {
       "quando": "2026-12-12T12:00:00-03:00",
-      "resumo": "Concluiu VTX-243 — VS Code: paridade Cursor x Copilot no CI",
+      "resumo": "Concluiu VTX-243 — VS Code: validação automática da paridade Cursor x Copilot no CI",
       "projeto_id": "vtx-core",
       "link": null
     },
     {
       "quando": "2026-12-12T12:00:00-03:00",
-      "resumo": "Concluiu VTX-244 — VS Code: piloto de uso real e guia de operação",
+      "resumo": "Concluiu VTX-244 — VS Code: piloto de uso real e guia curto de operação",
       "projeto_id": "vtx-core",
       "link": null
     },
     {
-      "quando": "2026-12-11T12:00:00-03:00",
-      "resumo": "Concluiu VTX-191 — Validar o hook pre-commit de gitleaks no CI",
+      "quando": "2026-12-12T12:00:00-03:00",
+      "resumo": "Concluiu VTX-248 — Previsão de conclusão por fase e geral no ROADMAP (otimista e realista)",
       "projeto_id": "vtx-core",
       "link": null
     }
