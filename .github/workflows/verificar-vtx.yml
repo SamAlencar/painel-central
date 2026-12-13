@@ -18,12 +18,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Checkout do vtx-core com histórico completo
-        uses: actions/checkout@v4
-        with:
-          repository: SamAlencar/vtx-core
-          ref: main
-          fetch-depth: 0
+      - name: Checkout público do vtx-core com histórico completo
+        run: git clone https://github.com/SamAlencar/vtx-core.git .
 
       - name: Configurar Python
         uses: actions/setup-python@v5
