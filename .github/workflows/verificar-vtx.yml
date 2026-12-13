@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
+  workflow_run:
+    workflows: ["Atualizar dados do painel"]
+    types: [completed]
 
 permissions:
   contents: read
