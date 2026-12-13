@@ -1,0 +1,37 @@
+name: Verificar painel VTX
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verificar-painel-vtx
+  cancel-in-progress: false
+
+jobs:
+  verificar:
+    name: Frescor e sanitização do painel
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout do vtx-core com histórico completo
+        uses: actions/checkout@v4
+        with:
+          repository: SamAlencar/vtx-core
+          ref: main
+          fetch-depth: 0
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependência do backlog
+        run: python -m pip install pyyaml==6.0.3
+
+      - name: Verificar frescor, reflexo e vazamento
+        run: python3 scripts/verificar_painel.py --max-horas 2
