@@ -258,19 +258,19 @@ Prazos:
 
 ### VTX · Vix · saudável
 
-Criação da base de conhecimento e documentação de diretrizes. 155 de 293 tarefas concluídas. A rotina diária tem registro em 12/12/2026.
+Criação da base de conhecimento e documentação de diretrizes. 160 de 300 tarefas concluídas. A rotina diária tem registro em 13/12/2026.
 
-Fonte: github. Atualizado em: 12/12/2026.
+Fonte: github. Atualizado em: 13/12/2026.
 
-Rotina diária em 12/12/2026.
+Rotina diária em 13/12/2026.
 
 | Projeto | Saúde | Progresso | Última atividade |
 | --- | --- | --- | --- |
-| VTX Core | saudável | 155/293 (52,9%) | 12/12/2026 |
+| VTX Core | saudável | 160/300 (53,3%) | 13/12/2026 |
 
 Rotinas:
 
-- Backlog diário da VTX — diária — última 12/12/2026 — em dia
+- Backlog diário da VTX — diária — última 13/12/2026 — em dia
 
 > Nenhum item do backlog está marcado como aprovação pendente do Samuel.
 
@@ -278,14 +278,14 @@ Rotinas:
 
 Repositório ativo: 4medco-base-conhecimento. 10 de 18 tarefas da etapa 4 concluídas (55,6%). Em espera: 4medco-med-hub, 4medco-platform, 4medco-website.
 
-Fonte: github. Atualizado em: 12/12/2026.
+Fonte: github. Atualizado em: 13/12/2026.
 
 Último push em 30/10/2026.
 
 | Projeto | Saúde | Progresso | Última atividade |
 | --- | --- | --- | --- |
 | 4medco-base-conhecimento | parado | 10/18 (55,6%) | 30/10/2026 |
-| 4medco-med-hub | planejado | sem contagem | 12/12/2026 |
+| 4medco-med-hub | planejado | sem contagem | 13/12/2026 |
 | 4medco-platform | planejado | sem contagem | 17/02/2026 |
 | 4medco-website | planejado | sem contagem | 26/12/2025 |
 
