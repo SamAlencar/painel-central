@@ -90,7 +90,7 @@ Rotinas:
 
 Prazos:
 
-- 06/03/2027 — Previsão de término no ritmo planejado — Tekto Calc
+- 07/03/2027 — Previsão de término no ritmo planejado — Tekto Calc
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 2 trechos omitidos pelo filtro público.
@@ -113,7 +113,7 @@ Rotinas:
 
 Prazos:
 
-- 31/01/2027 — Previsão de término no ritmo planejado — Tekto Docs
+- 01/02/2027 — Previsão de término no ritmo planejado — Tekto Docs
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 2 trechos omitidos pelo filtro público.
@@ -136,7 +136,7 @@ Rotinas:
 
 Prazos:
 
-- 05/03/2027 — Previsão de término no ritmo planejado — Tekto Model
+- 06/03/2027 — Previsão de término no ritmo planejado — Tekto Model
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 2 trechos omitidos pelo filtro público.
@@ -159,7 +159,7 @@ Rotinas:
 
 Prazos:
 
-- 26/01/2027 — Previsão de término no ritmo planejado — Tekto Studio
+- 27/01/2027 — Previsão de término no ritmo planejado — Tekto Studio
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 2 trechos omitidos pelo filtro público.
@@ -182,7 +182,7 @@ Rotinas:
 
 Prazos:
 
-- 24/03/2027 — Previsão de término no ritmo planejado — Tek Team
+- 25/03/2027 — Previsão de término no ritmo planejado — Tek Team
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 2 trechos omitidos pelo filtro público.
@@ -205,7 +205,7 @@ Rotinas:
 
 Prazos:
 
-- 22/02/2027 — Previsão de término no ritmo planejado — Tek Hunter
+- 23/02/2027 — Previsão de término no ritmo planejado — Tek Hunter
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 2 trechos omitidos pelo filtro público.
@@ -228,7 +228,7 @@ Rotinas:
 
 Prazos:
 
-- 06/01/2027 — Previsão de término no ritmo planejado — Tek Catalog
+- 07/01/2027 — Previsão de término no ritmo planejado — Tek Catalog
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 2 trechos omitidos pelo filtro público.
@@ -251,26 +251,26 @@ Rotinas:
 
 Prazos:
 
-- 23/01/2027 — Previsão de término no ritmo planejado — Tek Token
+- 24/01/2027 — Previsão de término no ritmo planejado — Tek Token
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 2 trechos omitidos pelo filtro público.
 
 ### VTX · Vix · saudável
 
-Criação da base de conhecimento e documentação de diretrizes. 160 de 300 tarefas concluídas. A rotina diária tem registro em 14/12/2026.
+Criação da base de conhecimento e documentação de diretrizes. 161 de 302 tarefas concluídas. A rotina diária tem registro em 15/12/2026.
 
-Fonte: github. Atualizado em: 14/12/2026.
+Fonte: github. Atualizado em: 15/12/2026.
 
-Rotina diária em 14/12/2026.
+Rotina diária em 15/12/2026.
 
 | Projeto | Saúde | Progresso | Última atividade |
 | --- | --- | --- | --- |
-| VTX Core | saudável | 160/300 (53,3%) | 14/12/2026 |
+| VTX Core | saudável | 161/302 (53,3%) | 15/12/2026 |
 
 Rotinas:
 
-- Backlog diário da VTX — diária — última 14/12/2026 — em dia
+- Backlog diário da VTX — diária — última 15/12/2026 — em dia
 
 > Nenhum item do backlog está marcado como aprovação pendente do Samuel.
 
