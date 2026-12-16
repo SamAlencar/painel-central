@@ -124,6 +124,23 @@ def test_mapear_vtx():
     assert "segredo" not in blob
 
 
+def test_monitoramento_vtx():
+    """VTX-249: protege os gatilhos e o limite de frescor do monitoramento."""
+    workflow = (ROOT / ".github" / "workflows" / "verificar-vtx.yml").read_text(encoding="utf-8")
+    assert 'name: Verificar painel VTX' in workflow
+    assert 'cron: "17 * * * *"' in workflow
+    assert 'workflow_dispatch:' in workflow
+    assert 'workflow_run:' in workflow
+    assert 'workflows: ["Atualizar dados do painel"]' in workflow
+    assert 'types: [completed]' in workflow
+    assert 'contents: read' in workflow
+    assert 'git clone https://github.com/SamAlencar/vtx-core.git .' in workflow
+    assert 'scripts/verificar_painel.py --max-horas 2' in workflow
+    assert 'actions/checkout' not in workflow
+    assert 'timeout-minutes: 10' in workflow
+    assert 'Limitação nomeada' in workflow
+    assert 'voltar a privado' in workflow
+
 def json_blob(doc) -> str:
     import json
     return json.dumps(doc, ensure_ascii=False)
@@ -135,4 +152,5 @@ if __name__ == "__main__":
     test_exemplos()
     test_mapear_tekto()
     test_mapear_vtx()
+    test_monitoramento_vtx()
     print("testes ok")

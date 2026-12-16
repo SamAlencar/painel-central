@@ -1,0 +1,43 @@
+# VTX-249: verificação independente e somente leitura do painel.
+# Limitação nomeada: o clone do vtx-core é público e sem token. Se o
+# vtx-core voltar a privado (intenção registrada de Samuel), o clone
+# falha e este job fica vermelho de forma visível — nunca um OK falso —
+# até migrar para checkout autenticado com token somente-leitura,
+# o que exige decisão de Samuel (segredo/credencial). Não marcar a
+# VTX-249 como concluída sem ciclos reais comprovados após o merge.
+name: Verificar painel VTX
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Atualizar dados do painel"]
+    types: [completed]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verificar-painel-vtx
+  cancel-in-progress: false
+
+jobs:
+  verificar:
+    name: Frescor e sanitização do painel
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout público do vtx-core com histórico completo
+        run: git clone https://github.com/SamAlencar/vtx-core.git .
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependência do backlog
+        run: python -m pip install pyyaml==6.0.3
+
+      - name: Verificar frescor, reflexo e vazamento
+        run: python3 scripts/verificar_painel.py --max-horas 2
