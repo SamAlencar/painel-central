@@ -1,3 +1,10 @@
+# VTX-249: verificação independente e somente leitura do painel.
+# Limitação nomeada: o clone do vtx-core é público e sem token. Se o
+# vtx-core voltar a privado (intenção registrada de Samuel), o clone
+# falha e este job fica vermelho de forma visível — nunca um OK falso —
+# até migrar para checkout autenticado com token somente-leitura,
+# o que exige decisão de Samuel (segredo/credencial). Não marcar a
+# VTX-249 como concluída sem ciclos reais comprovados após o merge.
 name: Verificar painel VTX
 
 on:

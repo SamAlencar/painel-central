@@ -137,6 +137,9 @@ def test_monitoramento_vtx():
     assert 'git clone https://github.com/SamAlencar/vtx-core.git .' in workflow
     assert 'scripts/verificar_painel.py --max-horas 2' in workflow
     assert 'actions/checkout' not in workflow
+    assert 'timeout-minutes: 10' in workflow
+    assert 'Limitação nomeada' in workflow
+    assert 'voltar a privado' in workflow
 
 def json_blob(doc) -> str:
     import json
