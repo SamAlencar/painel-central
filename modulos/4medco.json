@@ -17,7 +17,7 @@
   "saude": {
     "motivo": "Último push em 30/10/2026."
   },
-  "atualizado_em": "2026-12-13T15:56:32+00:00",
+  "atualizado_em": "2026-12-16T15:38:55+00:00",
   "projetos": [
     {
       "id": "4medco-base-conhecimento",
@@ -70,9 +70,9 @@
       "descricao": "med-hub (4med.co): piloto interno da VTX, refeito do zero (ver vtx-core/projects/med-hub)",
       "status": "pausado",
       "saude": "planejado",
-      "saude_motivo": "Em espera. Último push em 13/12/2026.",
+      "saude_motivo": "Em espera. Último push em 16/12/2026.",
       "progresso": null,
-      "ultima_atividade": "2026-12-13T15:56:32+00:00",
+      "ultima_atividade": "2026-12-16T15:38:55+00:00",
       "nota": "Em espera; só metadados.",
       "frentes": [],
       "destaques": []
@@ -113,8 +113,32 @@
   "aguardando_samuel": [],
   "atividade": [
     {
-      "quando": "2026-12-12T11:32:58+00:00",
-      "resumo": "4medco-med-hub: Bootstrap do med-hub pelo template web da VTX (VTX-197)",
+      "quando": "2026-12-16T15:38:55+00:00",
+      "resumo": "4medco-med-hub: Merge pull request #5 from SamAlencar/docs/vtx-030-relatorio-qa-incremento-1",
+      "projeto_id": "4medco-med-hub",
+      "link": "https://github.com/SamAlencar/4medco-med-hub"
+    },
+    {
+      "quando": "2026-12-16T15:25:16+00:00",
+      "resumo": "4medco-med-hub: docs(vtx-030): relatório de QA do incremento 1 (parcial nomeada)",
+      "projeto_id": "4medco-med-hub",
+      "link": "https://github.com/SamAlencar/4medco-med-hub"
+    },
+    {
+      "quando": "2026-12-16T15:01:19+00:00",
+      "resumo": "4medco-med-hub: Merge pull request #4 from SamAlencar/vtx-247-hu02-perfil",
+      "projeto_id": "4medco-med-hub",
+      "link": "https://github.com/SamAlencar/4medco-med-hub"
+    },
+    {
+      "quando": "2026-12-16T14:58:47+00:00",
+      "resumo": "4medco-med-hub: VTX-247 revisão: salvar pela tela audita mudança de CRM (origem tela) e CRM longo não é truncado",
+      "projeto_id": "4medco-med-hub",
+      "link": "https://github.com/SamAlencar/4medco-med-hub"
+    },
+    {
+      "quando": "2026-12-16T14:51:03+00:00",
+      "resumo": "4medco-med-hub: VTX-247: HU-02 perfil do médico e CRM pelo chat com confirmação",
       "projeto_id": "4medco-med-hub",
       "link": "https://github.com/SamAlencar/4medco-med-hub"
     },
@@ -159,30 +183,6 @@
       "resumo": "4medco-platform: feat: implementar sistema unificado de assinaturas de seguros e melhorias",
       "projeto_id": "4medco-platform",
       "link": "https://github.com/SamAlencar/4medco-platform"
-    },
-    {
-      "quando": "2026-01-02T17:47:33+00:00",
-      "resumo": "4medco-platform: feat: melhorias de responsividade mobile e ajustes de UI - Ajustes de responsividade para mobile em cards, botões e componentes - Melhorias na topbar mobile com logo como botão - Ajustes em component…",
-      "projeto_id": "4medco-platform",
-      "link": "https://github.com/SamAlencar/4medco-platform"
-    },
-    {
-      "quando": "2025-12-19T03:34:54+00:00",
-      "resumo": "4medco-website: feat: implementar pÃ¡ginas pÃºblicas e roteamento",
-      "projeto_id": "4medco-website",
-      "link": "https://github.com/SamAlencar/4medco-website"
-    },
-    {
-      "quando": "2025-12-19T03:34:43+00:00",
-      "resumo": "4medco-website: feat: adicionar componentes pÃºblicos do website",
-      "projeto_id": "4medco-website",
-      "link": "https://github.com/SamAlencar/4medco-website"
-    },
-    {
-      "quando": "2025-12-19T03:34:39+00:00",
-      "resumo": "4medco-website: feat: adicionar serviÃ§o Stripe para checkout",
-      "projeto_id": "4medco-website",
-      "link": "https://github.com/SamAlencar/4medco-website"
     }
   ],
   "links": [

@@ -7,7 +7,7 @@
     "nome": "Vix",
     "papel": "Operação da VTX, empresa de TI tocada por agentes"
   },
-  "resumo": "Criação da base de conhecimento e documentação de diretrizes. 199 de 302 tarefas concluídas. A rotina diária tem registro em 16/12/2026.",
+  "resumo": "Criação da base de conhecimento e documentação de diretrizes. 225 de 302 tarefas concluídas. A rotina diária tem registro em 16/12/2026.",
   "exemplo": false,
   "fonte": {
     "tipo": "github",
@@ -29,24 +29,24 @@
       "saude": "saudavel",
       "saude_motivo": "Rotina diária em 16/12/2026.",
       "progresso": {
-        "feitos": 199,
+        "feitos": 225,
         "total": 302,
-        "percentual": 65.9
+        "percentual": 74.5
       },
       "ultima_atividade": "2026-12-16T12:00:00-03:00",
       "nota": "Tarefas de construir a fila de aprovação não entram como pedido ao Samuel.",
       "frentes": [
         {
           "nome": "Integração com Cursor e VS Code e operação",
-          "feitos": 27,
+          "feitos": 29,
           "total": 40,
-          "percentual": 67.5
+          "percentual": 72.5
         },
         {
           "nome": "Catálogo de ferramentas",
-          "feitos": 32,
+          "feitos": 35,
           "total": 39,
-          "percentual": 82.1
+          "percentual": 89.7
         },
         {
           "nome": "Processo e operação de agentes",
@@ -56,27 +56,27 @@
         },
         {
           "nome": "Capacidades para o piloto plataforma-projetos",
-          "feitos": 17,
+          "feitos": 29,
           "total": 36,
-          "percentual": 47.2
+          "percentual": 80.6
         },
         {
           "nome": "Consolidação e validação",
-          "feitos": 14,
+          "feitos": 16,
           "total": 27,
-          "percentual": 51.9
+          "percentual": 59.3
         },
         {
           "nome": "Primeiros clientes",
-          "feitos": 19,
+          "feitos": 23,
           "total": 26,
-          "percentual": 73.1
+          "percentual": 88.5
         },
         {
           "nome": "Plataforma de acompanhamento (projeto interno)",
-          "feitos": 9,
+          "feitos": 11,
           "total": 20,
-          "percentual": 45.0
+          "percentual": 55.0
         },
         {
           "nome": "Segurança e operação",
@@ -98,9 +98,9 @@
         },
         {
           "nome": "Diretrizes por papel",
-          "feitos": 0,
+          "feitos": 1,
           "total": 10,
-          "percentual": 0.0
+          "percentual": 10.0
         },
         {
           "nome": "Fundação",
@@ -119,12 +119,12 @@
           "texto": "Painel-central: monitoramento de atualização e alerta de parada"
         },
         {
-          "id": "VTX-200",
-          "texto": "Módulos reutilizáveis extraídos do med-hub"
-        },
-        {
           "id": "VTX-010",
           "texto": "Fluxo de trabalho entre agentes (SOP)"
+        },
+        {
+          "id": "VTX-203",
+          "texto": "Template de app Expo (só quando houver cliente de app)"
         }
       ]
     }
@@ -161,6 +161,12 @@
     },
     {
       "quando": "2026-12-16T12:00:00-03:00",
+      "resumo": "Concluiu VTX-016 — Padrões de projeto e DDD",
+      "projeto_id": "vtx-core",
+      "link": null
+    },
+    {
+      "quando": "2026-12-16T12:00:00-03:00",
       "resumo": "Concluiu VTX-156 — SaaS multi-inquilino: login Google, papéis por disciplina e convites",
       "projeto_id": "vtx-core",
       "link": null
@@ -172,44 +178,38 @@
       "link": null
     },
     {
-      "quando": "2026-12-15T12:00:00-03:00",
-      "resumo": "Concluiu VTX-301 — Contratos condicionais e gates dos templates de projeto",
+      "quando": "2026-12-16T12:00:00-03:00",
+      "resumo": "Concluiu VTX-256 — Ciclo de vida do cliente: suporte, manutenção e offboarding",
       "projeto_id": "vtx-core",
       "link": null
     },
     {
-      "quando": "2026-12-15T12:00:00-03:00",
-      "resumo": "Concluiu VTX-293 — Auditoria de uso de acessos",
+      "quando": "2026-12-16T12:00:00-03:00",
+      "resumo": "Concluiu VTX-153 — Importação de arquivos: DWG/DXF só leitura e extração de PDF, DOCX e XLSX",
       "projeto_id": "vtx-core",
       "link": null
     },
     {
-      "quando": "2026-12-15T12:00:00-03:00",
-      "resumo": "Concluiu VTX-290 — Rotação e revogação de segredos ensaiada",
+      "quando": "2026-12-16T12:00:00-03:00",
+      "resumo": "Concluiu VTX-268 — Golden paths anotados para padrões recorrentes",
       "projeto_id": "vtx-core",
       "link": null
     },
     {
-      "quando": "2026-12-15T12:00:00-03:00",
-      "resumo": "Concluiu VTX-259 — Atualização automática de dependências",
+      "quando": "2026-12-16T12:00:00-03:00",
+      "resumo": "Concluiu VTX-231 — Alinhar o rollback do devops-sre.md ao padrão Cloudflare Pages",
       "projeto_id": "vtx-core",
       "link": null
     },
     {
-      "quando": "2026-12-15T12:00:00-03:00",
-      "resumo": "Concluiu VTX-255 — Alerta de cliente defasado na ressincronização",
+      "quando": "2026-12-16T12:00:00-03:00",
+      "resumo": "Concluiu VTX-149 — Medição de tokens, franquia com pausa e chave própria (BYOK)",
       "projeto_id": "vtx-core",
       "link": null
     },
     {
-      "quando": "2026-12-15T12:00:00-03:00",
-      "resumo": "Concluiu VTX-297 — Política de concorrência, filas e bloqueios entre tarefas",
-      "projeto_id": "vtx-core",
-      "link": null
-    },
-    {
-      "quando": "2026-12-15T12:00:00-03:00",
-      "resumo": "Concluiu VTX-281 — Mapa de contas e acessos externos",
+      "quando": "2026-12-16T12:00:00-03:00",
+      "resumo": "Concluiu VTX-200 — Módulos reutilizáveis extraídos do med-hub",
       "projeto_id": "vtx-core",
       "link": null
     }
