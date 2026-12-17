@@ -7,7 +7,7 @@
     "nome": "Vix",
     "papel": "Operação da VTX, empresa de TI tocada por agentes"
   },
-  "resumo": "Criação da base de conhecimento e documentação de diretrizes. 228 de 302 tarefas concluídas. A rotina diária tem registro em 16/12/2026.",
+  "resumo": "Criação da base de conhecimento e documentação de diretrizes. 232 de 302 tarefas concluídas. A rotina diária tem registro em 16/12/2026.",
   "exemplo": false,
   "fonte": {
     "tipo": "github",
@@ -29,9 +29,9 @@
       "saude": "saudavel",
       "saude_motivo": "Rotina diária em 16/12/2026.",
       "progresso": {
-        "feitos": 228,
+        "feitos": 232,
         "total": 302,
-        "percentual": 75.5
+        "percentual": 76.8
       },
       "ultima_atividade": "2026-12-16T12:00:00-03:00",
       "nota": "Tarefas de construir a fila de aprovação não entram como pedido ao Samuel.",
@@ -50,9 +50,9 @@
         },
         {
           "nome": "Processo e operação de agentes",
-          "feitos": 33,
+          "feitos": 34,
           "total": 36,
-          "percentual": 91.7
+          "percentual": 94.4
         },
         {
           "nome": "Capacidades para o piloto plataforma-projetos",
@@ -62,9 +62,9 @@
         },
         {
           "nome": "Consolidação e validação",
-          "feitos": 16,
+          "feitos": 18,
           "total": 27,
-          "percentual": 59.3
+          "percentual": 66.7
         },
         {
           "nome": "Primeiros clientes",
@@ -74,9 +74,9 @@
         },
         {
           "nome": "Plataforma de acompanhamento (projeto interno)",
-          "feitos": 12,
+          "feitos": 13,
           "total": 20,
-          "percentual": 60.0
+          "percentual": 65.0
         },
         {
           "nome": "Segurança e operação",
@@ -111,20 +111,20 @@
       ],
       "destaques": [
         {
-          "id": "VTX-249",
-          "texto": "Painel-central: monitoramento de atualização e alerta de parada"
-        },
-        {
-          "id": "VTX-010",
-          "texto": "Fluxo de trabalho entre agentes (SOP)"
-        },
-        {
           "id": "VTX-203",
           "texto": "Template de app Expo (só quando houver cliente de app)"
         },
         {
           "id": "VTX-250",
           "texto": "Proteção de branch e portões do GitHub verificados"
+        },
+        {
+          "id": "VTX-251",
+          "texto": "Backup e restauração testada do núcleo e dos clientes"
+        },
+        {
+          "id": "VTX-252",
+          "texto": "Varredura de segredos no histórico completo"
         }
       ]
     }
