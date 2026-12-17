@@ -258,19 +258,19 @@ Prazos:
 
 ### VTX · Vix · saudável
 
-Criação da base de conhecimento e documentação de diretrizes. 232 de 302 tarefas concluídas. A rotina diária tem registro em 16/12/2026.
+Criação da base de conhecimento e documentação de diretrizes. 235 de 302 tarefas concluídas. A rotina diária tem registro em 17/12/2026.
 
-Fonte: github. Atualizado em: 16/12/2026.
+Fonte: github. Atualizado em: 17/12/2026.
 
-Rotina diária em 16/12/2026.
+Rotina diária em 17/12/2026.
 
 | Projeto | Saúde | Progresso | Última atividade |
 | --- | --- | --- | --- |
-| VTX Core | saudável | 232/302 (76,8%) | 16/12/2026 |
+| VTX Core | saudável | 235/302 (77,8%) | 17/12/2026 |
 
 Rotinas:
 
-- Backlog diário da VTX — diária — última 16/12/2026 — em dia
+- Backlog diário da VTX — diária — última 17/12/2026 — em dia
 
 > Nenhum item do backlog está marcado como aprovação pendente do Samuel.
 

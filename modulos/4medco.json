@@ -17,7 +17,7 @@
   "saude": {
     "motivo": "Último push em 30/10/2026."
   },
-  "atualizado_em": "2026-12-17T03:19:02+00:00",
+  "atualizado_em": "2026-12-17T07:08:34+00:00",
   "projetos": [
     {
       "id": "4medco-base-conhecimento",
@@ -72,7 +72,7 @@
       "saude": "planejado",
       "saude_motivo": "Em espera. Último push em 17/12/2026.",
       "progresso": null,
-      "ultima_atividade": "2026-12-17T03:19:02+00:00",
+      "ultima_atividade": "2026-12-17T07:08:34+00:00",
       "nota": "Em espera; só metadados.",
       "frentes": [],
       "destaques": []
@@ -113,6 +113,18 @@
   "aguardando_samuel": [],
   "atividade": [
     {
+      "quando": "2026-12-17T07:08:34+00:00",
+      "resumo": "4medco-med-hub: Merge pull request #7 from SamAlencar/vtx-062-ambiente-nuvem",
+      "projeto_id": "4medco-med-hub",
+      "link": "https://github.com/SamAlencar/4medco-med-hub"
+    },
+    {
+      "quando": "2026-12-17T06:58:38+00:00",
+      "resumo": "4medco-med-hub: feat(VTX-062): ambiente de agente de nuvem fail-closed (environment.json, contrato e protocolo)",
+      "projeto_id": "4medco-med-hub",
+      "link": "https://github.com/SamAlencar/4medco-med-hub"
+    },
+    {
       "quando": "2026-12-17T03:19:02+00:00",
       "resumo": "4medco-med-hub: Merge pull request #6 from SamAlencar/docs/vtx-187-indice-migracao",
       "projeto_id": "4medco-med-hub",
@@ -127,18 +139,6 @@
     {
       "quando": "2026-12-16T15:38:55+00:00",
       "resumo": "4medco-med-hub: Merge pull request #5 from SamAlencar/docs/vtx-030-relatorio-qa-incremento-1",
-      "projeto_id": "4medco-med-hub",
-      "link": "https://github.com/SamAlencar/4medco-med-hub"
-    },
-    {
-      "quando": "2026-12-16T15:25:16+00:00",
-      "resumo": "4medco-med-hub: docs(vtx-030): relatório de QA do incremento 1 (parcial nomeada)",
-      "projeto_id": "4medco-med-hub",
-      "link": "https://github.com/SamAlencar/4medco-med-hub"
-    },
-    {
-      "quando": "2026-12-16T15:01:19+00:00",
-      "resumo": "4medco-med-hub: Merge pull request #4 from SamAlencar/vtx-247-hu02-perfil",
       "projeto_id": "4medco-med-hub",
       "link": "https://github.com/SamAlencar/4medco-med-hub"
     },
