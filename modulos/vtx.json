@@ -202,14 +202,14 @@
       "link": null
     },
     {
-      "quando": "2026-12-16T12:00:00-03:00",
-      "resumo": "Concluiu VTX-063 — Orquestração com issues, PRs e agentes de nuvem por papel e tipo de projeto",
+      "quando": "2026-12-17T12:00:00-03:00",
+      "resumo": "Concluiu VTX-148 — Orquestração de LLM: roteamento por modelo, streaming e fallback",
       "projeto_id": "vtx-core",
       "link": null
     },
     {
-      "quando": "2026-12-16T12:00:00-03:00",
-      "resumo": "Concluiu VTX-151 — Versionamento de modelos IFC: versões, branches, diff e merge",
+      "quando": "2026-12-17T12:00:00-03:00",
+      "resumo": "Concluiu VTX-117 — Painel Markdown: conexões por projeto e alertas de conexão",
       "projeto_id": "vtx-core",
       "link": null
     }
