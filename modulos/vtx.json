@@ -7,7 +7,7 @@
     "nome": "Vix",
     "papel": "Operação da VTX, empresa de TI tocada por agentes"
   },
-  "resumo": "Criação da base de conhecimento e documentação de diretrizes. 239 de 308 tarefas concluídas. A rotina diária tem registro em 19/12/2026.",
+  "resumo": "Criação da base de conhecimento e documentação de diretrizes. 238 de 310 tarefas concluídas. A rotina diária tem registro em 19/12/2026.",
   "exemplo": false,
   "fonte": {
     "tipo": "github",
@@ -29,9 +29,9 @@
       "saude": "saudavel",
       "saude_motivo": "Rotina diária em 19/12/2026.",
       "progresso": {
-        "feitos": 239,
-        "total": 308,
-        "percentual": 77.6
+        "feitos": 238,
+        "total": 310,
+        "percentual": 76.8
       },
       "ultima_atividade": "2026-12-19T12:00:00-03:00",
       "nota": "Tarefas de construir a fila de aprovação não entram como pedido ao Samuel.",
@@ -39,8 +39,8 @@
         {
           "nome": "Integração com Cursor e VS Code e operação",
           "feitos": 30,
-          "total": 41,
-          "percentual": 73.2
+          "total": 42,
+          "percentual": 71.4
         },
         {
           "nome": "Catálogo de ferramentas",
@@ -50,9 +50,9 @@
         },
         {
           "nome": "Processo e operação de agentes",
-          "feitos": 34,
+          "feitos": 33,
           "total": 36,
-          "percentual": 94.4
+          "percentual": 91.7
         },
         {
           "nome": "Capacidades para o piloto plataforma-projetos",
@@ -75,8 +75,8 @@
         {
           "nome": "Plataforma de acompanhamento (projeto interno)",
           "feitos": 18,
-          "total": 25,
-          "percentual": 72.0
+          "total": 26,
+          "percentual": 69.2
         },
         {
           "nome": "Segurança e operação",
@@ -154,6 +154,12 @@
       "link": null
     },
     {
+      "quando": "2026-12-19T12:00:00-03:00",
+      "resumo": "Concluiu VTX-248 — Previsão de conclusão por fase e geral no ROADMAP (otimista e realista)",
+      "projeto_id": "vtx-core",
+      "link": null
+    },
+    {
       "quando": "2026-12-17T12:00:00-03:00",
       "resumo": "Concluiu VTX-093 — Interface web: métricas, custos e alertas",
       "projeto_id": "vtx-core",
@@ -204,12 +210,6 @@
     {
       "quando": "2026-12-17T12:00:00-03:00",
       "resumo": "Concluiu VTX-304 — Canal de decisões — schema e validador de pedido e registro",
-      "projeto_id": "vtx-core",
-      "link": null
-    },
-    {
-      "quando": "2026-12-17T12:00:00-03:00",
-      "resumo": "Concluiu VTX-307 — Canal de decisões — protocolo do watchdog e dos agentes",
       "projeto_id": "vtx-core",
       "link": null
     }
