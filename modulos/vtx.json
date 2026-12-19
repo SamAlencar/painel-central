@@ -7,7 +7,7 @@
     "nome": "Vix",
     "papel": "Operação da VTX, empresa de TI tocada por agentes"
   },
-  "resumo": "Criação da base de conhecimento e documentação de diretrizes. 237 de 308 tarefas concluídas. A rotina diária tem registro em 18/12/2026.",
+  "resumo": "Criação da base de conhecimento e documentação de diretrizes. 237 de 308 tarefas concluídas. A rotina diária tem registro em 19/12/2026.",
   "exemplo": false,
   "fonte": {
     "tipo": "github",
@@ -15,9 +15,9 @@
   },
   "status": "saudavel",
   "saude": {
-    "motivo": "Rotina diária em 18/12/2026."
+    "motivo": "Rotina diária em 19/12/2026."
   },
-  "atualizado_em": "2026-12-18T12:00:00-03:00",
+  "atualizado_em": "2026-12-19T12:00:00-03:00",
   "projetos": [
     {
       "id": "vtx-core",
@@ -27,13 +27,13 @@
       "descricao": "Criação da base de conhecimento e documentação de diretrizes",
       "status": "ativo",
       "saude": "saudavel",
-      "saude_motivo": "Rotina diária em 18/12/2026.",
+      "saude_motivo": "Rotina diária em 19/12/2026.",
       "progresso": {
         "feitos": 237,
         "total": 308,
         "percentual": 76.9
       },
-      "ultima_atividade": "2026-12-18T12:00:00-03:00",
+      "ultima_atividade": "2026-12-19T12:00:00-03:00",
       "nota": "Tarefas de construir a fila de aprovação não entram como pedido ao Samuel.",
       "frentes": [
         {
@@ -134,7 +134,7 @@
     {
       "nome": "Backlog diário da VTX",
       "frequencia": "diária",
-      "ultima_execucao": "2026-12-18T12:00:00-03:00",
+      "ultima_execucao": "2026-12-19T12:00:00-03:00",
       "status": "em_dia",
       "nota": "Conclusões do dia no backlog público."
     }
