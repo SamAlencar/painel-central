@@ -166,6 +166,18 @@
       "link": null
     },
     {
+      "quando": "2026-12-19T12:00:00-03:00",
+      "resumo": "Concluiu VTX-272 — Memória de projeto com frescor, compactação e checkpoint",
+      "projeto_id": "vtx-core",
+      "link": null
+    },
+    {
+      "quando": "2026-12-19T12:00:00-03:00",
+      "resumo": "Concluiu VTX-270 — Doctor de ambiente e toolchain reproduzível",
+      "projeto_id": "vtx-core",
+      "link": null
+    },
+    {
       "quando": "2026-12-17T12:00:00-03:00",
       "resumo": "Concluiu VTX-093 — Interface web: métricas, custos e alertas",
       "projeto_id": "vtx-core",
@@ -198,18 +210,6 @@
     {
       "quando": "2026-12-17T12:00:00-03:00",
       "resumo": "Concluiu VTX-275 — Evals de ambiente com agente e contexto limitados",
-      "projeto_id": "vtx-core",
-      "link": null
-    },
-    {
-      "quando": "2026-12-17T12:00:00-03:00",
-      "resumo": "Concluiu VTX-265 — INDEX da knowledge roteável por intenção",
-      "projeto_id": "vtx-core",
-      "link": null
-    },
-    {
-      "quando": "2026-12-17T12:00:00-03:00",
-      "resumo": "Concluiu VTX-248 — Previsão de conclusão por fase e geral no ROADMAP (otimista e realista)",
       "projeto_id": "vtx-core",
       "link": null
     }
