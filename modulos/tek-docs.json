@@ -589,20 +589,7 @@
       "link": null
     }
   ],
-  "atividade": [
-    {
-      "quando": "2026-10-31T12:19:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: Backlog: Integração VTX (F13) — TD-085..TD-086",
-      "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/35"
-    },
-    {
-      "quando": "2026-10-30T14:17:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: DUVIDAS: D-005 (nível de informação necessário) e D-009 (NBR 9050 em casa unifamiliar) decididas",
-      "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/34"
-    }
-  ],
+  "atividade": [],
   "links": [
     {
       "rotulo": "Tekto Docs",
@@ -611,6 +598,6 @@
   ],
   "avisos": [
     "Cada projeto mostra no máximo 12 frentes, as de maior volume.",
-    "2 trechos omitidos pelo filtro público."
+    "1 trechos omitidos pelo filtro público."
   ]
 }

@@ -7,17 +7,17 @@
     "nome": "Eng/Tek",
     "papel": "Engenharia: cálculo, documento, modelo e estúdio"
   },
-  "resumo": "Tekto Calc — 48 de 130 tarefas concluídas (36,9%). 8 dúvidas de backlog abertas.",
+  "resumo": "Tekto Calc — 71 de 158 tarefas concluídas (44,9%). 7 dúvidas de backlog abertas.",
   "exemplo": false,
   "fonte": {
     "tipo": "github",
     "detalhe": "Lido via API do GitHub: docs/BACKLOG.md, docs/DUVIDAS.md e PRs mesclados. Só entram contagens, títulos curtos e datas."
   },
-  "status": "parado",
+  "status": "saudavel",
   "saude": {
-    "motivo": "Entrega em 31/10/2026."
+    "motivo": "Entrega em 22/12/2026."
   },
-  "atualizado_em": "2026-10-31T12:19:00-03:00",
+  "atualizado_em": "2026-12-22T15:00:00-03:00",
   "projetos": [
     {
       "id": "calc",
@@ -26,16 +26,22 @@
       "url": "https://github.com/SamAlencar/tek-calc",
       "descricao": "Rotinas de cálculo de engenharia em Python",
       "status": "ativo",
-      "saude": "parado",
-      "saude_motivo": "Entrega em 31/10/2026.",
+      "saude": "saudavel",
+      "saude_motivo": "Entrega em 22/12/2026.",
       "progresso": {
-        "feitos": 48,
-        "total": 130,
-        "percentual": 36.9
+        "feitos": 71,
+        "total": 158,
+        "percentual": 44.9
       },
-      "ultima_atividade": "2026-10-31T12:19:00-03:00",
-      "nota": "Ritmo planejado: 1 tarefa/dia. Previsão de término: 2027-03-14.",
+      "ultima_atividade": "2026-12-22T15:00:00-03:00",
+      "nota": "Ritmo planejado: 1 tarefa/dia. Previsão de término: 2027-03-19.",
       "frentes": [
+        {
+          "nome": "Urgente — estruturas (decisão do Samuel, 22/12/2026)",
+          "feitos": 23,
+          "total": 28,
+          "percentual": 82.1
+        },
         {
           "nome": "Concreto armado",
           "feitos": 15,
@@ -101,30 +107,24 @@
           "feitos": 5,
           "total": 5,
           "percentual": 100.0
-        },
-        {
-          "nome": "Ações e combinações",
-          "feitos": 4,
-          "total": 4,
-          "percentual": 100.0
         }
       ],
       "destaques": [
         {
-          "id": "TC-011",
-          "texto": "Abertura característica de fissuras"
+          "id": "TC-130",
+          "texto": "Fichas de leitura normativa e exemplos de validação"
         },
         {
-          "id": "TC-012",
-          "texto": "Armadura de pele"
+          "id": "TC-137",
+          "texto": "Barra tracionada de treliça"
         },
         {
-          "id": "TC-013",
-          "texto": "Laje maciça armada em uma direção"
+          "id": "TC-138",
+          "texto": "Barra comprimida de treliça"
         },
         {
-          "id": "TC-014",
-          "texto": "Laje maciça com quatro bordas apoiadas"
+          "id": "TC-154",
+          "texto": "Viga, pilar e laje de ponta a ponta"
         }
       ]
     }
@@ -133,7 +133,7 @@
     {
       "id": "calc-previsao",
       "titulo": "Previsão de término no ritmo planejado — Tekto Calc",
-      "data": "2027-03-14",
+      "data": "2027-03-19",
       "projeto_id": "calc",
       "tipo": "previsao"
     }
@@ -142,8 +142,8 @@
     {
       "nome": "Backlog do Tekto Calc",
       "frequencia": "diária",
-      "ultima_execucao": "2026-10-31T12:19:00-03:00",
-      "status": "atrasada",
+      "ultima_execucao": "2026-12-22T15:00:00-03:00",
+      "status": "em_dia",
       "nota": "1 tarefa/dia"
     }
   ],
@@ -151,16 +151,6 @@
     {
       "id": "calc-D-005",
       "titulo": "D-005 — Fichas do catálogo ABNT não abertas nas instalações",
-      "detalhe": null,
-      "desde": null,
-      "projeto_id": "calc",
-      "urgencia": "media",
-      "tipo": "duvida",
-      "link": null
-    },
-    {
-      "id": "calc-D-012",
-      "titulo": "D-012 — Célula ilegível da classe IV na tabela de cobrimento da NBR 6118:2026",
       "detalhe": null,
       "desde": null,
       "projeto_id": "calc",
@@ -231,10 +221,76 @@
   ],
   "atividade": [
     {
-      "quando": "2026-10-31T12:19:00-03:00",
-      "resumo": "Mesclou em Tekto Calc: Backlog: Integração VTX (F13) — TC-126..TC-129",
+      "quando": "2026-12-22T15:00:00-03:00",
+      "resumo": "Mesclou em Tekto Calc: TC-156: ligações em perfil formado a frio",
       "projeto_id": "calc",
-      "link": "https://github.com/SamAlencar/tek-calc/pull/49"
+      "link": "https://github.com/SamAlencar/tek-calc/pull/73"
+    },
+    {
+      "quando": "2026-12-22T14:33:00-03:00",
+      "resumo": "Mesclou em Tekto Calc: TC-155: perfil formado a frio, seções e barras",
+      "projeto_id": "calc",
+      "link": "https://github.com/SamAlencar/tek-calc/pull/72"
+    },
+    {
+      "quando": "2026-12-22T14:26:00-03:00",
+      "resumo": "Mesclou em Tekto Calc: TC-153: emendas, contraventamento e apoio da treliça",
+      "projeto_id": "calc",
+      "link": "https://github.com/SamAlencar/tek-calc/pull/71"
+    },
+    {
+      "quando": "2026-12-22T14:20:00-03:00",
+      "resumo": "Mesclou em Tekto Calc: TC-152: ligação soldada da treliça",
+      "projeto_id": "calc",
+      "link": "https://github.com/SamAlencar/tek-calc/pull/70"
+    },
+    {
+      "quando": "2026-12-22T14:14:00-03:00",
+      "resumo": "Mesclou em Tekto Calc: TC-147: grupo de parafusos e chapa de ligação",
+      "projeto_id": "calc",
+      "link": "https://github.com/SamAlencar/tek-calc/pull/69"
+    },
+    {
+      "quando": "2026-12-22T14:10:00-03:00",
+      "resumo": "Mesclou em Tekto Calc: TC-146: ligação parafusada da treliça",
+      "projeto_id": "calc",
+      "link": "https://github.com/SamAlencar/tek-calc/pull/68"
+    },
+    {
+      "quando": "2026-12-22T14:04:00-03:00",
+      "resumo": "Mesclou em Tekto Calc: TC-150: comprimento equivalente e detalhamento do pilar",
+      "projeto_id": "calc",
+      "link": "https://github.com/SamAlencar/tek-calc/pull/67"
+    },
+    {
+      "quando": "2026-12-22T14:00:00-03:00",
+      "resumo": "Mesclou em Tekto Calc: TC-149: pilar à flexo-compressão oblíqua",
+      "projeto_id": "calc",
+      "link": "https://github.com/SamAlencar/tek-calc/pull/66"
+    },
+    {
+      "quando": "2026-12-22T13:56:00-03:00",
+      "resumo": "Mesclou em Tekto Calc: TC-145: detalhamento executável da viga",
+      "projeto_id": "calc",
+      "link": "https://github.com/SamAlencar/tek-calc/pull/65"
+    },
+    {
+      "quando": "2026-12-22T13:51:00-03:00",
+      "resumo": "Mesclou em Tekto Calc: TC-144: cobrimento nominal e relação água/cimento",
+      "projeto_id": "calc",
+      "link": "https://github.com/SamAlencar/tek-calc/pull/64"
+    },
+    {
+      "quando": "2026-12-22T13:47:00-03:00",
+      "resumo": "Mesclou em Tekto Calc: TC-143: pele da viga e espaçamentos de estribos",
+      "projeto_id": "calc",
+      "link": "https://github.com/SamAlencar/tek-calc/pull/63"
+    },
+    {
+      "quando": "2026-12-22T13:42:00-03:00",
+      "resumo": "Mesclou em Tekto Calc: TC-142: abertura de fissuras em viga",
+      "projeto_id": "calc",
+      "link": "https://github.com/SamAlencar/tek-calc/pull/62"
     }
   ],
   "links": [
@@ -245,6 +301,6 @@
   ],
   "avisos": [
     "Cada projeto mostra no máximo 12 frentes, as de maior volume.",
-    "2 trechos omitidos pelo filtro público."
+    "1 trechos omitidos pelo filtro público."
   ]
 }

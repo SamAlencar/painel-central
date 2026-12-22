@@ -859,32 +859,7 @@
       "link": null
     }
   ],
-  "atividade": [
-    {
-      "quando": "2026-10-31T12:19:00-03:00",
-      "resumo": "Mesclou em Tekto Model: Backlog: Integração VTX (F13) — TM-261..TM-264",
-      "projeto_id": "model",
-      "link": "https://github.com/SamAlencar/tek-model/pull/68"
-    },
-    {
-      "quando": "2026-10-30T16:02:00-03:00",
-      "resumo": "Mesclou em Tekto Model: TM-249: fluxo recomendado IA, lista de pendências e aprovação no Revit",
-      "projeto_id": "model",
-      "link": "https://github.com/SamAlencar/tek-model/pull/67"
-    },
-    {
-      "quando": "2026-10-30T15:55:00-03:00",
-      "resumo": "Mesclou em Tekto Model: TM-248: predefinições de estilo visual de vistas e botão Estilos de vista",
-      "projeto_id": "model",
-      "link": "https://github.com/SamAlencar/tek-model/pull/66"
-    },
-    {
-      "quando": "2026-10-30T14:17:00-03:00",
-      "resumo": "Mesclou em Tekto Model: DUVIDAS: D-020, D-030, D-032 e D-061 decididas",
-      "projeto_id": "model",
-      "link": "https://github.com/SamAlencar/tek-model/pull/65"
-    }
-  ],
+  "atividade": [],
   "links": [
     {
       "rotulo": "Tekto Model",
@@ -893,6 +868,6 @@
   ],
   "avisos": [
     "Cada projeto mostra no máximo 12 frentes, as de maior volume.",
-    "2 trechos omitidos pelo filtro público."
+    "1 trechos omitidos pelo filtro público."
   ]
 }

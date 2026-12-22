@@ -259,26 +259,7 @@
       "link": null
     }
   ],
-  "atividade": [
-    {
-      "quando": "2026-11-01T11:15:00-03:00",
-      "resumo": "Mesclou em Tek Catalog: TK-032: pacote instalável tek_catalog com API em JSON (v0.1.0)",
-      "projeto_id": "catalog",
-      "link": "https://github.com/SamAlencar/tek-catalog/pull/11"
-    },
-    {
-      "quando": "2026-10-31T12:19:00-03:00",
-      "resumo": "Mesclou em Tek Catalog: Backlog: Integração VTX (F13) — TK-032",
-      "projeto_id": "catalog",
-      "link": "https://github.com/SamAlencar/tek-catalog/pull/10"
-    },
-    {
-      "quando": "2026-10-30T11:16:00-03:00",
-      "resumo": "Mesclou em Tek Catalog: TK-008: validador local do catálogo (tools/validar.py)",
-      "projeto_id": "catalog",
-      "link": "https://github.com/SamAlencar/tek-catalog/pull/9"
-    }
-  ],
+  "atividade": [],
   "links": [
     {
       "rotulo": "Tek Catalog",
@@ -287,6 +268,6 @@
   ],
   "avisos": [
     "Cada projeto mostra no máximo 12 frentes, as de maior volume.",
-    "2 trechos omitidos pelo filtro público."
+    "1 trechos omitidos pelo filtro público."
   ]
 }

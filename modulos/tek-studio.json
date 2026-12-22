@@ -130,14 +130,7 @@
     }
   ],
   "aguardando_samuel": [],
-  "atividade": [
-    {
-      "quando": "2026-10-31T12:19:00-03:00",
-      "resumo": "Mesclou em Tekto Studio: Backlog: Integração VTX (F13) — TS-090",
-      "projeto_id": "studio",
-      "link": "https://github.com/SamAlencar/tek-studio/pull/17"
-    }
-  ],
+  "atividade": [],
   "links": [
     {
       "rotulo": "Tekto Studio",
@@ -146,6 +139,6 @@
   ],
   "avisos": [
     "Cada projeto mostra no máximo 12 frentes, as de maior volume.",
-    "2 trechos omitidos pelo filtro público."
+    "1 trechos omitidos pelo filtro público."
   ]
 }

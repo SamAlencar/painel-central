@@ -10,14 +10,14 @@ Os horários abaixo são o `atualizado_em` de cada módulo (a fonte), não o ins
 
 Dúvida aberta no backlog não é, sozinha, uma aprovação formal. Itens de módulos de exemplo ficam fora desta lista.
 
-### Tekto Calc · Eng/Tek · 8
+### Tekto Calc · Eng/Tek · 7
 
 - D-005 — Fichas do catálogo ABNT não abertas nas instalações
-- D-012 — Célula ilegível da classe IV na tabela de cobrimento da NBR 6118:2026
 - D-013 — Itens da NBR 10844:1989 não lidos no dimensionamento pluvial
 - D-014 — Armadura mínima e máxima da seção T
 - D-015 — Gancho com cobrimento menor que 3φ no item 9.4.2.5
-- … e mais 3 no site e em `modulos/tek-calc.json`
+- D-016 — Definição de Ic e yt no momento de fissuração e na inércia equivalente
+- … e mais 2 no site e em `modulos/tek-calc.json`
 
 ### Tekto Docs · Eng/Tek · 44
 
@@ -72,28 +72,28 @@ Dúvida aberta no backlog não é, sozinha, uma aprovação formal. Itens de mó
 
 ## Frentes
 
-### Tekto Calc · Eng/Tek · parado
+### Tekto Calc · Eng/Tek · saudável
 
-Tekto Calc — 48 de 130 tarefas concluídas (36,9%). 8 dúvidas de backlog abertas.
+Tekto Calc — 71 de 158 tarefas concluídas (44,9%). 7 dúvidas de backlog abertas.
 
-Fonte: github. Atualizado em: 31/10/2026.
+Fonte: github. Atualizado em: 22/12/2026.
 
-Entrega em 31/10/2026.
+Entrega em 22/12/2026.
 
 | Projeto | Saúde | Progresso | Última atividade |
 | --- | --- | --- | --- |
-| Tekto Calc | parado | 48/130 (36,9%) | 31/10/2026 |
+| Tekto Calc | saudável | 71/158 (44,9%) | 22/12/2026 |
 
 Rotinas:
 
-- Backlog do Tekto Calc — diária — última 31/10/2026 — atrasada
+- Backlog do Tekto Calc — diária — última 22/12/2026 — em dia
 
 Prazos:
 
-- 14/03/2027 — Previsão de término no ritmo planejado — Tekto Calc
+- 19/03/2027 — Previsão de término no ritmo planejado — Tekto Calc
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
-> 2 trechos omitidos pelo filtro público.
+> 1 trechos omitidos pelo filtro público.
 
 ### Tekto Docs · Eng/Tek · parado
 
@@ -116,7 +116,7 @@ Prazos:
 - 08/02/2027 — Previsão de término no ritmo planejado — Tekto Docs
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
-> 2 trechos omitidos pelo filtro público.
+> 1 trechos omitidos pelo filtro público.
 
 ### Tekto Model · Eng/Tek · parado
 
@@ -139,7 +139,7 @@ Prazos:
 - 13/03/2027 — Previsão de término no ritmo planejado — Tekto Model
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
-> 2 trechos omitidos pelo filtro público.
+> 1 trechos omitidos pelo filtro público.
 
 ### Tekto Studio · Eng/Tek · parado
 
@@ -162,7 +162,7 @@ Prazos:
 - 03/02/2027 — Previsão de término no ritmo planejado — Tekto Studio
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
-> 2 trechos omitidos pelo filtro público.
+> 1 trechos omitidos pelo filtro público.
 
 ### Tek Team · Eng/Tek · parado
 
@@ -185,7 +185,7 @@ Prazos:
 - 01/04/2027 — Previsão de término no ritmo planejado — Tek Team
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
-> 2 trechos omitidos pelo filtro público.
+> 1 trechos omitidos pelo filtro público.
 
 ### Tek Hunter · Eng/Tek · parado
 
@@ -208,7 +208,7 @@ Prazos:
 - 02/03/2027 — Previsão de término no ritmo planejado — Tek Hunter
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
-> 2 trechos omitidos pelo filtro público.
+> 1 trechos omitidos pelo filtro público.
 
 ### Tek Catalog · Eng/Tek · parado
 
@@ -231,7 +231,7 @@ Prazos:
 - 14/01/2027 — Previsão de término no ritmo planejado — Tek Catalog
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
-> 2 trechos omitidos pelo filtro público.
+> 1 trechos omitidos pelo filtro público.
 
 ### Tek Token · Eng/Tek · parado
 
@@ -254,23 +254,23 @@ Prazos:
 - 31/01/2027 — Previsão de término no ritmo planejado — Tek Token
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
-> 2 trechos omitidos pelo filtro público.
+> 1 trechos omitidos pelo filtro público.
 
 ### VTX · Vix · saudável
 
-Criação da base de conhecimento e documentação de diretrizes. 238 de 310 tarefas concluídas. A rotina diária tem registro em 21/12/2026.
+Criação da base de conhecimento e documentação de diretrizes. 238 de 310 tarefas concluídas. A rotina diária tem registro em 22/12/2026.
 
-Fonte: github. Atualizado em: 21/12/2026.
+Fonte: github. Atualizado em: 22/12/2026.
 
-Rotina diária em 21/12/2026.
+Rotina diária em 22/12/2026.
 
 | Projeto | Saúde | Progresso | Última atividade |
 | --- | --- | --- | --- |
-| VTX Core | saudável | 238/310 (76,8%) | 21/12/2026 |
+| VTX Core | saudável | 238/310 (76,8%) | 22/12/2026 |
 
 Rotinas:
 
-- Backlog diário da VTX — diária — última 21/12/2026 — em dia
+- Backlog diário da VTX — diária — última 22/12/2026 — em dia
 
 > Nenhum item do backlog está marcado como aprovação pendente do Samuel.
 
