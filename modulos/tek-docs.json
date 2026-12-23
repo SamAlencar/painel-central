@@ -7,7 +7,7 @@
     "nome": "Eng/Tek",
     "papel": "Engenharia: cálculo, documento, modelo e estúdio"
   },
-  "resumo": "Tekto Docs — 374 de 492 tarefas concluídas (76%). 71 dúvidas de backlog abertas.",
+  "resumo": "Tekto Docs — 387 de 499 tarefas concluídas (77,6%). 70 dúvidas de backlog abertas.",
   "exemplo": false,
   "fonte": {
     "tipo": "github",
@@ -17,7 +17,7 @@
   "saude": {
     "motivo": "Entrega em 23/12/2026."
   },
-  "atualizado_em": "2026-12-23T14:54:00-03:00",
+  "atualizado_em": "2026-12-23T20:17:00-03:00",
   "projetos": [
     {
       "id": "docs",
@@ -29,30 +29,30 @@
       "saude": "saudavel",
       "saude_motivo": "Entrega em 23/12/2026.",
       "progresso": {
-        "feitos": 374,
-        "total": 492,
-        "percentual": 76.0
+        "feitos": 387,
+        "total": 499,
+        "percentual": 77.6
       },
-      "ultima_atividade": "2026-12-23T14:54:00-03:00",
-      "nota": "Ritmo planejado: 1 tarefa/dia. Previsão de término: 2027-04-20.",
+      "ultima_atividade": "2026-12-23T20:17:00-03:00",
+      "nota": "Ritmo planejado: 1 tarefa/dia. Previsão de término: 2027-04-14.",
       "frentes": [
         {
           "nome": "Fundação e expansão da base de especificações e laudos",
-          "feitos": 177,
+          "feitos": 180,
           "total": 281,
-          "percentual": 63.0
+          "percentual": 64.1
         },
         {
           "nome": "Fundação teórica dos cálculos do tek-calc",
-          "feitos": 110,
+          "feitos": 112,
           "total": 112,
-          "percentual": 98.2
+          "percentual": 100.0
         },
         {
           "nome": "Instalações",
-          "feitos": 29,
+          "feitos": 33,
           "total": 37,
-          "percentual": 78.4
+          "percentual": 89.2
         },
         {
           "nome": "Lacunas de teoria da conferência TD-086",
@@ -85,6 +85,12 @@
           "percentual": 100.0
         },
         {
+          "nome": "Ficha de sistema de incêndio",
+          "feitos": 6,
+          "total": 6,
+          "percentual": 100.0
+        },
+        {
           "nome": "Especificações",
           "feitos": 5,
           "total": 5,
@@ -101,12 +107,6 @@
           "feitos": 4,
           "total": 4,
           "percentual": 100.0
-        },
-        {
-          "nome": "BIM",
-          "feitos": 2,
-          "total": 3,
-          "percentual": 66.7
         }
       ],
       "destaques": [
@@ -115,16 +115,16 @@
           "texto": "Padrão de nomenclatura BIM"
         },
         {
-          "id": "TD-061",
-          "texto": "Memorial descritivo modelo de proteção contra incêndio"
+          "id": "TD-066",
+          "texto": "Memorial descritivo modelo de CFTV"
         },
         {
-          "id": "TD-062",
-          "texto": "Especificação de materiais de proteção contra incêndio"
+          "id": "TD-067",
+          "texto": "Especificação de materiais de CFTV"
         },
         {
-          "id": "TD-063",
-          "texto": "Checklist de projeto e compatibilização de proteção contra incêndio"
+          "id": "TD-068",
+          "texto": "Checklist de projeto e compatibilização de CFTV"
         }
       ]
     }
@@ -133,7 +133,7 @@
     {
       "id": "docs-previsao",
       "titulo": "Previsão de término no ritmo planejado — Tekto Docs",
-      "data": "2027-04-20",
+      "data": "2027-04-14",
       "projeto_id": "docs",
       "tipo": "previsao"
     }
@@ -142,7 +142,7 @@
     {
       "nome": "Backlog do Tekto Docs",
       "frequencia": "diária",
-      "ultima_execucao": "2026-12-23T14:54:00-03:00",
+      "ultima_execucao": "2026-12-23T20:17:00-03:00",
       "status": "em_dia",
       "nota": "1 tarefa/dia"
     }
@@ -659,16 +659,6 @@
       "link": null
     },
     {
-      "id": "docs-D-062",
-      "titulo": "D-062 — Miolo do guia IPT da CGAU-MSP não lido por inteiro (Apêndice A, item 8 e Apêndice B)",
-      "detalhe": null,
-      "desde": null,
-      "projeto_id": "docs",
-      "urgencia": "media",
-      "tipo": "duvida",
-      "link": null
-    },
-    {
       "id": "docs-D-063",
       "titulo": "D-063 — Normas centrais do guia IPT de inspeções em OAEs sem ficha",
       "detalhe": null,
@@ -861,70 +851,28 @@
   ],
   "atividade": [
     {
-      "quando": "2026-12-23T14:54:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: docs(incendio): TD-061 parcial — memorial ancorado em NOR-13714/NOR-10897",
+      "quando": "2026-12-23T20:17:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: docs(tek-docs): TD-343 guia IPT da CGAU-MSP fichado por inteiro",
       "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/502"
+      "link": "https://github.com/SamAlencar/tek-docs/pull/521"
     },
     {
-      "quando": "2026-12-23T14:52:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: docs(incendio): TD-063 parcial — checklist de projeto ancorado em NOR-13714/NOR-10897",
+      "quando": "2026-12-23T19:53:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: docs(legislacao): TD-279 ficha parcial de divergencia da IT 25 Parte 4 (armazenamento fracionado)",
       "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/497"
+      "link": "https://github.com/SamAlencar/tek-docs/pull/520"
     },
     {
-      "quando": "2026-12-23T14:50:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: docs(td-062): especificação de materiais de incêndio com âncoras NOR-13714/10897 (parcial)",
+      "quando": "2026-12-23T19:48:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: feat(vtx): pasta vtx/ inicial para a plataforma de acompanhamento",
       "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/505"
+      "link": "https://github.com/SamAlencar/tek-docs/pull/519"
     },
     {
-      "quando": "2026-12-23T14:50:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: docs(dados-telecom): TD-057 memorial atualizado com a ficha NOR-14565",
+      "quando": "2026-12-23T18:47:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: docs(backlog): fecha TD-310 — Catálogo de Ativos ABCP 2008 (LIT-ABCP-010)",
       "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/498"
-    },
-    {
-      "quando": "2026-12-23T14:49:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: docs(checklist): TD-064 parcial — checklist de inspeção de incêndio ancora NOR-13714/10897 (não fecha: faltam 17240/10898/12693)",
-      "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/503"
-    },
-    {
-      "quando": "2026-12-23T14:49:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: docs(td-082): apêndice de incêndio com âncoras NOR-13714/NOR-10897 (parcial nomeado)",
-      "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/499"
-    },
-    {
-      "quando": "2026-12-23T14:48:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: docs(checklist): TD-060 inspecao de dados e telecom com NOR-14565",
-      "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/504"
-    },
-    {
-      "quando": "2026-12-23T14:46:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: docs(dados-telecom): TD-059 checklist de projeto com âncoras NOR-14565",
-      "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/501"
-    },
-    {
-      "quando": "2026-12-23T14:45:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: docs(dados-telecom): TD-058 especificação de materiais com NOR-14565 (parcial nomeado)",
-      "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/500"
-    },
-    {
-      "quando": "2026-12-23T14:38:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: docs(norma): ficha NOR-14565 cabeamento estruturado (TD-490)",
-      "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/494"
-    },
-    {
-      "quando": "2026-12-23T14:38:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: docs(norma): ficha NOR-10897 chuveiros automáticos (TD-492)",
-      "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/495"
+      "link": "https://github.com/SamAlencar/tek-docs/pull/518"
     }
   ],
   "links": [

@@ -19,14 +19,14 @@ Dúvida aberta no backlog não é, sozinha, uma aprovação formal. Itens de mó
 - D-016 — Definição de Ic e yt no momento de fissuração e na inércia equivalente
 - … e mais 2 no site e em `modulos/tek-calc.json`
 
-### Tekto Docs · Eng/Tek · 71
+### Tekto Docs · Eng/Tek · 70
 
 - D-001 — Edições vigentes no acervo da Tekto
 - D-002 — Identificador estável das rotinas do tekto-calc
 - D-003 — Tipos de obra no escopo imediato
 - D-004 — Estrutura de laudo diante da NBR 13752 e da NBR 16747
 - D-008 — NBR 15358 ao lado da NBR 15526
-- … e mais 66 no site e em `modulos/tek-docs.json`
+- … e mais 65 no site e em `modulos/tek-docs.json`
 
 ### Tekto Model · Eng/Tek · 71
 
@@ -74,7 +74,7 @@ Dúvida aberta no backlog não é, sozinha, uma aprovação formal. Itens de mó
 
 ### Tekto Calc · Eng/Tek · saudável
 
-Tekto Calc — 137 de 253 tarefas concluídas (54,2%). 7 dúvidas de backlog abertas.
+Tekto Calc — 144 de 257 tarefas concluídas (56%). 7 dúvidas de backlog abertas.
 
 Fonte: github. Atualizado em: 23/12/2026.
 
@@ -82,7 +82,7 @@ Entrega em 23/12/2026.
 
 | Projeto | Saúde | Progresso | Última atividade |
 | --- | --- | --- | --- |
-| Tekto Calc | saudável | 137/253 (54,2%) | 23/12/2026 |
+| Tekto Calc | saudável | 144/257 (56%) | 23/12/2026 |
 
 Rotinas:
 
@@ -90,14 +90,14 @@ Rotinas:
 
 Prazos:
 
-- 18/04/2027 — Previsão de término no ritmo planejado — Tekto Calc
+- 15/04/2027 — Previsão de término no ritmo planejado — Tekto Calc
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 1 trechos omitidos pelo filtro público.
 
 ### Tekto Docs · Eng/Tek · saudável
 
-Tekto Docs — 374 de 492 tarefas concluídas (76%). 71 dúvidas de backlog abertas.
+Tekto Docs — 387 de 499 tarefas concluídas (77,6%). 70 dúvidas de backlog abertas.
 
 Fonte: github. Atualizado em: 23/12/2026.
 
@@ -105,7 +105,7 @@ Entrega em 23/12/2026.
 
 | Projeto | Saúde | Progresso | Última atividade |
 | --- | --- | --- | --- |
-| Tekto Docs | saudável | 374/492 (76%) | 23/12/2026 |
+| Tekto Docs | saudável | 387/499 (77,6%) | 23/12/2026 |
 
 Rotinas:
 
@@ -113,7 +113,7 @@ Rotinas:
 
 Prazos:
 
-- 20/04/2027 — Previsão de término no ritmo planejado — Tekto Docs
+- 14/04/2027 — Previsão de término no ritmo planejado — Tekto Docs
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 1 trechos omitidos pelo filtro público.
@@ -274,18 +274,18 @@ Rotinas:
 
 > Nenhum item do backlog está marcado como aprovação pendente do Samuel.
 
-### 4med.co · Bil · parado
+### 4med.co · Bil · saudável
 
 Repositório ativo: 4medco-base-conhecimento. 10 de 18 tarefas da etapa 4 concluídas (55,6%). Em espera: 4medco-med-hub, 4medco-platform, 4medco-website.
 
-Fonte: github. Atualizado em: 19/12/2026.
+Fonte: github. Atualizado em: 23/12/2026.
 
-Último push em 30/10/2026.
+Último push em 23/12/2026.
 
 | Projeto | Saúde | Progresso | Última atividade |
 | --- | --- | --- | --- |
-| 4medco-base-conhecimento | parado | 10/18 (55,6%) | 30/10/2026 |
-| 4medco-med-hub | planejado | sem contagem | 19/12/2026 |
+| 4medco-base-conhecimento | saudável | 10/18 (55,6%) | 23/12/2026 |
+| 4medco-med-hub | planejado | sem contagem | 23/12/2026 |
 | 4medco-platform | planejado | sem contagem | 17/02/2026 |
 | 4medco-website | planejado | sem contagem | 26/12/2025 |
 

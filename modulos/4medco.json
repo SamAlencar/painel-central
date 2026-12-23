@@ -13,11 +13,11 @@
     "tipo": "github",
     "detalhe": "API do GitHub: checklist planejamento/etapa4-plano.md de 4medco-base-conhecimento (só contagem e títulos curtos filtrados) e metadados dos demais repositórios."
   },
-  "status": "parado",
+  "status": "saudavel",
   "saude": {
-    "motivo": "Último push em 30/10/2026."
+    "motivo": "Último push em 23/12/2026."
   },
-  "atualizado_em": "2026-12-19T10:29:03+00:00",
+  "atualizado_em": "2026-12-23T22:43:28+00:00",
   "projetos": [
     {
       "id": "4medco-base-conhecimento",
@@ -26,14 +26,14 @@
       "url": "https://github.com/SamAlencar/4medco-base-conhecimento",
       "descricao": "Base de conhecimento e planejamento do 4med.co (med-hub): escopo, funcionalidades, MCPs e conteúdo contábil/jurídico",
       "status": "ativo",
-      "saude": "parado",
-      "saude_motivo": "Último push em 30/10/2026.",
+      "saude": "saudavel",
+      "saude_motivo": "Último push em 23/12/2026.",
       "progresso": {
         "feitos": 10,
         "total": 18,
         "percentual": 55.6
       },
-      "ultima_atividade": "2026-10-30T12:22:08+00:00",
+      "ultima_atividade": "2026-12-23T22:43:28+00:00",
       "nota": "Progresso do checklist planejamento/etapa4-plano.md (uma tarefa por dia útil).",
       "frentes": [
         {
@@ -70,9 +70,9 @@
       "descricao": "med-hub (4med.co): piloto interno da VTX, refeito do zero (ver vtx-core/projects/med-hub)",
       "status": "pausado",
       "saude": "planejado",
-      "saude_motivo": "Em espera. Último push em 19/12/2026.",
+      "saude_motivo": "Em espera. Último push em 23/12/2026.",
       "progresso": null,
-      "ultima_atividade": "2026-12-19T10:29:03+00:00",
+      "ultima_atividade": "2026-12-23T22:42:04+00:00",
       "nota": "Em espera; só metadados.",
       "frentes": [],
       "destaques": []
