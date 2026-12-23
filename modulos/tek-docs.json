@@ -7,17 +7,17 @@
     "nome": "Eng/Tek",
     "papel": "Engenharia: cálculo, documento, modelo e estúdio"
   },
-  "resumo": "Tekto Docs — 38 de 86 tarefas concluídas (44,2%). 44 dúvidas de backlog abertas.",
+  "resumo": "Tekto Docs — 94 de 426 tarefas concluídas (22,1%). 45 dúvidas de backlog abertas.",
   "exemplo": false,
   "fonte": {
     "tipo": "github",
     "detalhe": "Lido via API do GitHub: docs/BACKLOG.md, docs/DUVIDAS.md e PRs mesclados. Só entram contagens, títulos curtos e datas."
   },
-  "status": "parado",
+  "status": "saudavel",
   "saude": {
-    "motivo": "Entrega em 31/10/2026."
+    "motivo": "Entrega em 23/12/2026."
   },
-  "atualizado_em": "2026-10-31T12:19:00-03:00",
+  "atualizado_em": "2026-12-23T00:33:00-03:00",
   "projetos": [
     {
       "id": "docs",
@@ -26,16 +26,28 @@
       "url": "https://github.com/SamAlencar/tek-docs",
       "descricao": "Memoriais, especificações, laudos e fichas técnicas",
       "status": "ativo",
-      "saude": "parado",
-      "saude_motivo": "Entrega em 31/10/2026.",
+      "saude": "saudavel",
+      "saude_motivo": "Entrega em 23/12/2026.",
       "progresso": {
-        "feitos": 38,
-        "total": 86,
-        "percentual": 44.2
+        "feitos": 94,
+        "total": 426,
+        "percentual": 22.1
       },
-      "ultima_atividade": "2026-10-31T12:19:00-03:00",
-      "nota": "Ritmo planejado: 1 tarefa/dia. Previsão de término: 2027-02-08.",
+      "ultima_atividade": "2026-12-23T00:33:00-03:00",
+      "nota": "Ritmo planejado: 1 tarefa/dia. Previsão de término: 2027-11-20.",
       "frentes": [
+        {
+          "nome": "Fundação e expansão da base de especificações e laudos",
+          "feitos": 41,
+          "total": 281,
+          "percentual": 14.6
+        },
+        {
+          "nome": "Fundação teórica dos cálculos do tek-calc",
+          "feitos": 15,
+          "total": 59,
+          "percentual": 25.4
+        },
         {
           "nome": "Instalações",
           "feitos": 8,
@@ -95,18 +107,6 @@
           "feitos": 1,
           "total": 3,
           "percentual": 33.3
-        },
-        {
-          "nome": "Integração VTX (F13)",
-          "feitos": 0,
-          "total": 2,
-          "percentual": 0.0
-        },
-        {
-          "nome": "Estrutura NBR 6118:2026",
-          "feitos": 1,
-          "total": 1,
-          "percentual": 100.0
         }
       ],
       "destaques": [
@@ -133,7 +133,7 @@
     {
       "id": "docs-previsao",
       "titulo": "Previsão de término no ritmo planejado — Tekto Docs",
-      "data": "2027-02-08",
+      "data": "2027-11-20",
       "projeto_id": "docs",
       "tipo": "previsao"
     }
@@ -142,8 +142,8 @@
     {
       "nome": "Backlog do Tekto Docs",
       "frequencia": "diária",
-      "ultima_execucao": "2026-10-31T12:19:00-03:00",
-      "status": "atrasada",
+      "ultima_execucao": "2026-12-23T00:33:00-03:00",
+      "status": "em_dia",
       "nota": "1 tarefa/dia"
     }
   ],
@@ -189,38 +189,8 @@
       "link": null
     },
     {
-      "id": "docs-D-006",
-      "titulo": "D-006 — UF do Corpo de Bombeiros no escopo imediato",
-      "detalhe": null,
-      "desde": null,
-      "projeto_id": "docs",
-      "urgencia": "media",
-      "tipo": "duvida",
-      "link": null
-    },
-    {
       "id": "docs-D-008",
       "titulo": "D-008 — NBR 15358 ao lado da NBR 15526",
-      "detalhe": null,
-      "desde": null,
-      "projeto_id": "docs",
-      "urgencia": "media",
-      "tipo": "duvida",
-      "link": null
-    },
-    {
-      "id": "docs-D-010",
-      "titulo": "D-010 — Nível de desempenho no memorial de arquitetura",
-      "detalhe": null,
-      "desde": null,
-      "projeto_id": "docs",
-      "urgencia": "media",
-      "tipo": "duvida",
-      "link": null
-    },
-    {
-      "id": "docs-D-011",
-      "titulo": "D-011 — Subitens e valores numéricos da NBR 15575 no memorial de arquitetura",
       "detalhe": null,
       "desde": null,
       "projeto_id": "docs",
@@ -270,7 +240,7 @@
     },
     {
       "id": "docs-D-017",
-      "titulo": "D-017 — Valores de γg, γq, ψ0, ψ1 e ψ2 na NBR 8681:2025",
+      "titulo": "D-017 — Continuação da Tabela 6, Tabela 7 e transição da NBR 8681:2025",
       "detalhe": null,
       "desde": null,
       "projeto_id": "docs",
@@ -391,16 +361,6 @@
     {
       "id": "docs-D-029",
       "titulo": "D-029 — Ação de ocupação de escola na NBR 6120",
-      "detalhe": null,
-      "desde": null,
-      "projeto_id": "docs",
-      "urgencia": "media",
-      "tipo": "duvida",
-      "link": null
-    },
-    {
-      "id": "docs-D-030",
-      "titulo": "D-030 — Edição e item da NR-18",
       "detalhe": null,
       "desde": null,
       "projeto_id": "docs",
@@ -587,9 +547,132 @@
       "urgencia": "media",
       "tipo": "duvida",
       "link": null
+    },
+    {
+      "id": "docs-D-051",
+      "titulo": "D-051 — Miolo do FNDE Volume I não lido",
+      "detalhe": null,
+      "desde": null,
+      "projeto_id": "docs",
+      "urgencia": "media",
+      "tipo": "duvida",
+      "link": null
+    },
+    {
+      "id": "docs-D-052",
+      "titulo": "D-052 — Miolo do FNDE Volume II não lido e ano do arquivo divergente",
+      "detalhe": null,
+      "desde": null,
+      "projeto_id": "docs",
+      "urgencia": "media",
+      "tipo": "duvida",
+      "link": null
+    },
+    {
+      "id": "docs-D-053",
+      "titulo": "D-053 — Catálogos técnicos da FDE-SP atrás de cadastro gratuito",
+      "detalhe": null,
+      "desde": null,
+      "projeto_id": "docs",
+      "urgencia": "media",
+      "tipo": "duvida",
+      "link": null
+    },
+    {
+      "id": "docs-D-054",
+      "titulo": "D-054 — Guias do CBCA atrás de cadastro gratuito",
+      "detalhe": null,
+      "desde": null,
+      "projeto_id": "docs",
+      "urgencia": "media",
+      "tipo": "duvida",
+      "link": null
+    },
+    {
+      "id": "docs-D-055",
+      "titulo": "D-055 — Guias do IBRACON atrás de compra na Loja Virtual",
+      "detalhe": null,
+      "desde": null,
+      "projeto_id": "docs",
+      "urgencia": "media",
+      "tipo": "duvida",
+      "link": null
     }
   ],
-  "atividade": [],
+  "atividade": [
+    {
+      "quando": "2026-12-23T00:33:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: TD-383: teoria fora plano",
+      "projeto_id": "docs",
+      "link": "https://github.com/SamAlencar/tek-docs/pull/91"
+    },
+    {
+      "quando": "2026-12-23T00:20:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: TD-382: teoria auto-atarraxante",
+      "projeto_id": "docs",
+      "link": "https://github.com/SamAlencar/tek-docs/pull/90"
+    },
+    {
+      "quando": "2026-12-23T00:11:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: TD-129: ficha nbr-10844",
+      "projeto_id": "docs",
+      "link": "https://github.com/SamAlencar/tek-docs/pull/89"
+    },
+    {
+      "quando": "2026-12-22T23:57:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: TD-128: ficha nbr-8160",
+      "projeto_id": "docs",
+      "link": "https://github.com/SamAlencar/tek-docs/pull/88"
+    },
+    {
+      "quando": "2026-12-22T23:48:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: TD-126: ficha nbr-5419-4",
+      "projeto_id": "docs",
+      "link": "https://github.com/SamAlencar/tek-docs/pull/87"
+    },
+    {
+      "quando": "2026-12-22T23:45:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: TD-381: teoria formado frio",
+      "projeto_id": "docs",
+      "link": "https://github.com/SamAlencar/tek-docs/pull/86"
+    },
+    {
+      "quando": "2026-12-22T23:42:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: TD-380: teoria apoio",
+      "projeto_id": "docs",
+      "link": "https://github.com/SamAlencar/tek-docs/pull/85"
+    },
+    {
+      "quando": "2026-12-22T23:40:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: TD-125: ficha nbr-5419-3",
+      "projeto_id": "docs",
+      "link": "https://github.com/SamAlencar/tek-docs/pull/84"
+    },
+    {
+      "quando": "2026-12-22T23:31:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: TD-124: ficha nbr-5419-2",
+      "projeto_id": "docs",
+      "link": "https://github.com/SamAlencar/tek-docs/pull/83"
+    },
+    {
+      "quando": "2026-12-22T23:27:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: TD-123: ficha nbr-5419-1",
+      "projeto_id": "docs",
+      "link": "https://github.com/SamAlencar/tek-docs/pull/82"
+    },
+    {
+      "quando": "2026-12-22T23:22:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: TD-379: teoria emendas",
+      "projeto_id": "docs",
+      "link": "https://github.com/SamAlencar/tek-docs/pull/81"
+    },
+    {
+      "quando": "2026-12-22T23:18:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: TD-378: teoria soldas",
+      "projeto_id": "docs",
+      "link": "https://github.com/SamAlencar/tek-docs/pull/80"
+    }
+  ],
   "links": [
     {
       "rotulo": "Tekto Docs",

@@ -7,7 +7,7 @@
     "nome": "Eng/Tek",
     "papel": "Engenharia: cálculo, documento, modelo e estúdio"
   },
-  "resumo": "Tekto Calc — 125 de 245 tarefas concluídas (51%). 7 dúvidas de backlog abertas.",
+  "resumo": "Tekto Calc — 127 de 246 tarefas concluídas (51,6%). 7 dúvidas de backlog abertas.",
   "exemplo": false,
   "fonte": {
     "tipo": "github",
@@ -17,7 +17,7 @@
   "saude": {
     "motivo": "Entrega em 22/12/2026."
   },
-  "atualizado_em": "2026-12-22T19:48:00-03:00",
+  "atualizado_em": "2026-12-22T21:58:00-03:00",
   "projetos": [
     {
       "id": "calc",
@@ -29,18 +29,18 @@
       "saude": "saudavel",
       "saude_motivo": "Entrega em 22/12/2026.",
       "progresso": {
-        "feitos": 125,
-        "total": 245,
-        "percentual": 51.0
+        "feitos": 127,
+        "total": 246,
+        "percentual": 51.6
       },
-      "ultima_atividade": "2026-12-22T19:48:00-03:00",
+      "ultima_atividade": "2026-12-22T21:58:00-03:00",
       "nota": "Ritmo planejado: 1 tarefa/dia. Previsão de término: 2027-04-21.",
       "frentes": [
         {
           "nome": "Lacunas da fila urgente (decisão do Samuel, 22/12/2026)",
-          "feitos": 17,
+          "feitos": 18,
           "total": 80,
-          "percentual": 21.2
+          "percentual": 22.5
         },
         {
           "nome": "Urgente — estruturas (decisão do Samuel, 22/12/2026)",
@@ -103,10 +103,10 @@
           "percentual": 50.0
         },
         {
-          "nome": "Esgoto sanitário",
-          "feitos": 0,
-          "total": 5,
-          "percentual": 0.0
+          "nome": "Integração Robot Structural Analysis (decisão do Samuel, 22/12/2026)",
+          "feitos": 6,
+          "total": 6,
+          "percentual": 100.0
         }
       ],
       "destaques": [
@@ -142,7 +142,7 @@
     {
       "nome": "Backlog do Tekto Calc",
       "frequencia": "diária",
-      "ultima_execucao": "2026-12-22T19:48:00-03:00",
+      "ultima_execucao": "2026-12-22T21:58:00-03:00",
       "status": "em_dia",
       "nota": "1 tarefa/dia"
     }
@@ -219,80 +219,7 @@
       "link": null
     }
   ],
-  "atividade": [
-    {
-      "quando": "2026-12-22T19:48:00-03:00",
-      "resumo": "Mesclou em Tekto Calc: TC-194: verificar água/cimento e fck contra a classe",
-      "projeto_id": "calc",
-      "link": "https://github.com/SamAlencar/tek-calc/pull/110"
-    },
-    {
-      "quando": "2026-12-22T19:41:00-03:00",
-      "resumo": "Mesclou em Tekto Calc: TC-210: torção e flexo-torção da barra comprimida",
-      "projeto_id": "calc",
-      "link": "https://github.com/SamAlencar/tek-calc/pull/109"
-    },
-    {
-      "quando": "2026-12-22T19:34:00-03:00",
-      "resumo": "Mesclou em Tekto Calc: TC-209: iteração da largura efetiva na compressão do aço",
-      "projeto_id": "calc",
-      "link": "https://github.com/SamAlencar/tek-calc/pull/108"
-    },
-    {
-      "quando": "2026-12-22T19:27:00-03:00",
-      "resumo": "Mesclou em Tekto Calc: TC-221: arrancamento do chumbador e enrijecedores do apoio",
-      "projeto_id": "calc",
-      "link": "https://github.com/SamAlencar/tek-calc/pull/107"
-    },
-    {
-      "quando": "2026-12-22T19:20:00-03:00",
-      "resumo": "Mesclou em Tekto Calc: TC-244: prova de uso encadeando Robot e tek-calc",
-      "projeto_id": "calc",
-      "link": "https://github.com/SamAlencar/tek-calc/pull/106"
-    },
-    {
-      "quando": "2026-12-22T19:15:00-03:00",
-      "resumo": "Mesclou em Tekto Calc: TC-243: complementação pelas NBRs sobre resultados do Robot",
-      "projeto_id": "calc",
-      "link": "https://github.com/SamAlencar/tek-calc/pull/105"
-    },
-    {
-      "quando": "2026-12-22T19:09:00-03:00",
-      "resumo": "Mesclou em Tekto Calc: TC-242: imagens das análises do Robot para memoriais",
-      "projeto_id": "calc",
-      "link": "https://github.com/SamAlencar/tek-calc/pull/104"
-    },
-    {
-      "quando": "2026-12-22T19:01:00-03:00",
-      "resumo": "Mesclou em Tekto Calc: TC-241: análise no Robot e extração de esforços",
-      "projeto_id": "calc",
-      "link": "https://github.com/SamAlencar/tek-calc/pull/103"
-    },
-    {
-      "quando": "2026-12-22T18:54:00-03:00",
-      "resumo": "Mesclou em Tekto Calc: TC-240: modelagem estrutural via API do Robot",
-      "projeto_id": "calc",
-      "link": "https://github.com/SamAlencar/tek-calc/pull/102"
-    },
-    {
-      "quando": "2026-12-22T18:47:00-03:00",
-      "resumo": "Mesclou em Tekto Calc: TC-206: propriedades complementares das seções de treliça",
-      "projeto_id": "calc",
-      "link": "https://github.com/SamAlencar/tek-calc/pull/101"
-    },
-    {
-      "quando": "2026-12-22T18:42:00-03:00",
-      "resumo": "Mesclou em Tekto Calc: TC-085: banda de enlace de vídeo do CFTV",
-      "projeto_id": "calc",
-      "link": "https://github.com/SamAlencar/tek-calc/pull/100"
-    },
-    {
-      "quando": "2026-12-22T18:36:00-03:00",
-      "resumo": "Mesclou em Tekto Calc: TC-231: emenda excêntrica fora do plano em formado a frio",
-      "projeto_id": "calc",
-      "link": "https://github.com/SamAlencar/tek-calc/pull/99"
-    }
-  ],
+  "atividade": [],
   "links": [
     {
       "rotulo": "Tekto Calc",

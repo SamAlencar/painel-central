@@ -19,14 +19,14 @@ Dúvida aberta no backlog não é, sozinha, uma aprovação formal. Itens de mó
 - D-016 — Definição de Ic e yt no momento de fissuração e na inércia equivalente
 - … e mais 2 no site e em `modulos/tek-calc.json`
 
-### Tekto Docs · Eng/Tek · 44
+### Tekto Docs · Eng/Tek · 45
 
 - D-001 — Edições vigentes no acervo da Tekto
 - D-002 — Identificador estável das rotinas do tekto-calc
 - D-003 — Tipos de obra no escopo imediato
 - D-004 — Estrutura de laudo diante da NBR 13752 e da NBR 16747
-- D-006 — UF do Corpo de Bombeiros no escopo imediato
-- … e mais 39 no site e em `modulos/tek-docs.json`
+- D-008 — NBR 15358 ao lado da NBR 15526
+- … e mais 40 no site e em `modulos/tek-docs.json`
 
 ### Tekto Model · Eng/Tek · 71
 
@@ -74,7 +74,7 @@ Dúvida aberta no backlog não é, sozinha, uma aprovação formal. Itens de mó
 
 ### Tekto Calc · Eng/Tek · saudável
 
-Tekto Calc — 125 de 245 tarefas concluídas (51%). 7 dúvidas de backlog abertas.
+Tekto Calc — 127 de 246 tarefas concluídas (51,6%). 7 dúvidas de backlog abertas.
 
 Fonte: github. Atualizado em: 22/12/2026.
 
@@ -82,7 +82,7 @@ Entrega em 22/12/2026.
 
 | Projeto | Saúde | Progresso | Última atividade |
 | --- | --- | --- | --- |
-| Tekto Calc | saudável | 125/245 (51%) | 22/12/2026 |
+| Tekto Calc | saudável | 127/246 (51,6%) | 22/12/2026 |
 
 Rotinas:
 
@@ -95,25 +95,25 @@ Prazos:
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 1 trechos omitidos pelo filtro público.
 
-### Tekto Docs · Eng/Tek · parado
+### Tekto Docs · Eng/Tek · saudável
 
-Tekto Docs — 38 de 86 tarefas concluídas (44,2%). 44 dúvidas de backlog abertas.
+Tekto Docs — 94 de 426 tarefas concluídas (22,1%). 45 dúvidas de backlog abertas.
 
-Fonte: github. Atualizado em: 31/10/2026.
+Fonte: github. Atualizado em: 23/12/2026.
 
-Entrega em 31/10/2026.
+Entrega em 23/12/2026.
 
 | Projeto | Saúde | Progresso | Última atividade |
 | --- | --- | --- | --- |
-| Tekto Docs | parado | 38/86 (44,2%) | 31/10/2026 |
+| Tekto Docs | saudável | 94/426 (22,1%) | 23/12/2026 |
 
 Rotinas:
 
-- Backlog do Tekto Docs — diária — última 31/10/2026 — atrasada
+- Backlog do Tekto Docs — diária — última 23/12/2026 — em dia
 
 Prazos:
 
-- 08/02/2027 — Previsão de término no ritmo planejado — Tekto Docs
+- 20/11/2027 — Previsão de término no ritmo planejado — Tekto Docs
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 1 trechos omitidos pelo filtro público.
@@ -136,7 +136,7 @@ Rotinas:
 
 Prazos:
 
-- 13/03/2027 — Previsão de término no ritmo planejado — Tekto Model
+- 14/03/2027 — Previsão de término no ritmo planejado — Tekto Model
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 1 trechos omitidos pelo filtro público.
@@ -159,7 +159,7 @@ Rotinas:
 
 Prazos:
 
-- 03/02/2027 — Previsão de término no ritmo planejado — Tekto Studio
+- 04/02/2027 — Previsão de término no ritmo planejado — Tekto Studio
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 1 trechos omitidos pelo filtro público.
@@ -182,7 +182,7 @@ Rotinas:
 
 Prazos:
 
-- 01/04/2027 — Previsão de término no ritmo planejado — Tek Team
+- 02/04/2027 — Previsão de término no ritmo planejado — Tek Team
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 1 trechos omitidos pelo filtro público.
@@ -205,7 +205,7 @@ Rotinas:
 
 Prazos:
 
-- 02/03/2027 — Previsão de término no ritmo planejado — Tek Hunter
+- 03/03/2027 — Previsão de término no ritmo planejado — Tek Hunter
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 1 trechos omitidos pelo filtro público.
@@ -228,7 +228,7 @@ Rotinas:
 
 Prazos:
 
-- 14/01/2027 — Previsão de término no ritmo planejado — Tek Catalog
+- 15/01/2027 — Previsão de término no ritmo planejado — Tek Catalog
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 1 trechos omitidos pelo filtro público.
@@ -251,7 +251,7 @@ Rotinas:
 
 Prazos:
 
-- 31/01/2027 — Previsão de término no ritmo planejado — Tek Token
+- 01/02/2027 — Previsão de término no ritmo planejado — Tek Token
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 1 trechos omitidos pelo filtro público.
