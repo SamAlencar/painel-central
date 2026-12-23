@@ -7,7 +7,7 @@
     "nome": "Eng/Tek",
     "papel": "Engenharia: cálculo, documento, modelo e estúdio"
   },
-  "resumo": "Tekto Docs — 94 de 426 tarefas concluídas (22,1%). 45 dúvidas de backlog abertas.",
+  "resumo": "Tekto Docs — 271 de 471 tarefas concluídas (57,5%). 48 dúvidas de backlog abertas.",
   "exemplo": false,
   "fonte": {
     "tipo": "github",
@@ -17,7 +17,7 @@
   "saude": {
     "motivo": "Entrega em 23/12/2026."
   },
-  "atualizado_em": "2026-12-23T00:33:00-03:00",
+  "atualizado_em": "2026-12-23T08:05:00-03:00",
   "projetos": [
     {
       "id": "docs",
@@ -29,24 +29,24 @@
       "saude": "saudavel",
       "saude_motivo": "Entrega em 23/12/2026.",
       "progresso": {
-        "feitos": 94,
-        "total": 426,
-        "percentual": 22.1
+        "feitos": 271,
+        "total": 471,
+        "percentual": 57.5
       },
-      "ultima_atividade": "2026-12-23T00:33:00-03:00",
-      "nota": "Ritmo planejado: 1 tarefa/dia. Previsão de término: 2027-11-20.",
+      "ultima_atividade": "2026-12-23T08:05:00-03:00",
+      "nota": "Ritmo planejado: 1 tarefa/dia. Previsão de término: 2027-07-11.",
       "frentes": [
         {
           "nome": "Fundação e expansão da base de especificações e laudos",
-          "feitos": 41,
+          "feitos": 146,
           "total": 281,
-          "percentual": 14.6
+          "percentual": 52.0
         },
         {
           "nome": "Fundação teórica dos cálculos do tek-calc",
-          "feitos": 15,
-          "total": 59,
-          "percentual": 25.4
+          "feitos": 84,
+          "total": 104,
+          "percentual": 80.8
         },
         {
           "nome": "Instalações",
@@ -56,9 +56,9 @@
         },
         {
           "nome": "Normas",
-          "feitos": 4,
+          "feitos": 7,
           "total": 8,
-          "percentual": 50.0
+          "percentual": 87.5
         },
         {
           "nome": "Normas internacionais (comparativos)",
@@ -133,7 +133,7 @@
     {
       "id": "docs-previsao",
       "titulo": "Previsão de término no ritmo planejado — Tekto Docs",
-      "data": "2027-11-20",
+      "data": "2027-07-11",
       "projeto_id": "docs",
       "tipo": "previsao"
     }
@@ -142,7 +142,7 @@
     {
       "nome": "Backlog do Tekto Docs",
       "frequencia": "diária",
-      "ultima_execucao": "2026-12-23T00:33:00-03:00",
+      "ultima_execucao": "2026-12-23T08:05:00-03:00",
       "status": "em_dia",
       "nota": "1 tarefa/dia"
     }
@@ -500,7 +500,7 @@
     },
     {
       "id": "docs-D-046",
-      "titulo": "D-046 — Itens da NBR 14762:2010 e das partes 2 e 3 da NBR 16970 não registrados",
+      "titulo": "D-046 — Itens da NBR 14762:2010 e da parte 2 da NBR 16970 não registrados, detalhes da parte 3 a reconferir",
       "detalhe": null,
       "desde": null,
       "projeto_id": "docs",
@@ -597,80 +597,110 @@
       "urgencia": "media",
       "tipo": "duvida",
       "link": null
+    },
+    {
+      "id": "docs-D-056",
+      "titulo": "D-056 — Detalhe da NBR 13749:2013 e norma de procedimento do revestimento de argamassa",
+      "detalhe": null,
+      "desde": null,
+      "projeto_id": "docs",
+      "urgencia": "media",
+      "tipo": "duvida",
+      "link": null
+    },
+    {
+      "id": "docs-D-057",
+      "titulo": "D-057 — Norma de procedimento do assentamento de piso cerâmico sem ficha",
+      "detalhe": null,
+      "desde": null,
+      "projeto_id": "docs",
+      "urgencia": "media",
+      "tipo": "duvida",
+      "link": null
+    },
+    {
+      "id": "docs-D-058",
+      "titulo": "D-058 — Ônus jurídico da prova em tese de parecer de umidade",
+      "detalhe": null,
+      "desde": null,
+      "projeto_id": "docs",
+      "urgencia": "media",
+      "tipo": "duvida",
+      "link": null
     }
   ],
   "atividade": [
     {
-      "quando": "2026-12-23T00:33:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: TD-383: teoria fora plano",
+      "quando": "2026-12-23T08:05:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: docs(td-272): ficha parcial IT 21/2026 extintores de incêndio (LEG-CBPMESP-031)",
       "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/91"
+      "link": "https://github.com/SamAlencar/tek-docs/pull/295"
     },
     {
-      "quando": "2026-12-23T00:20:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: TD-382: teoria auto-atarraxante",
+      "quando": "2026-12-23T08:03:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: docs(td-271): ficha parcial IT 20/2026 sinalização de emergência (LEG-CBPMESP-030)",
       "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/90"
+      "link": "https://github.com/SamAlencar/tek-docs/pull/294"
     },
     {
-      "quando": "2026-12-23T00:11:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: TD-129: ficha nbr-10844",
+      "quando": "2026-12-23T08:01:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: docs(td-270): ficha parcial IT 19/2026 sistema de detecção e alarme de incêndio (LEG-CBPMESP-029)",
       "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/89"
+      "link": "https://github.com/SamAlencar/tek-docs/pull/293"
     },
     {
-      "quando": "2026-12-22T23:57:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: TD-128: ficha nbr-8160",
+      "quando": "2026-12-23T08:00:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: docs(td-269): ficha parcial IT 18/2026 iluminação de emergência (LEG-CBPMESP-028)",
       "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/88"
+      "link": "https://github.com/SamAlencar/tek-docs/pull/292"
     },
     {
-      "quando": "2026-12-22T23:48:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: TD-126: ficha nbr-5419-4",
+      "quando": "2026-12-23T08:00:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: docs(td-257): ficha parcial da IT 14/2026 do CBPMESP — carga de incêndio",
       "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/87"
+      "link": "https://github.com/SamAlencar/tek-docs/pull/291"
     },
     {
-      "quando": "2026-12-22T23:45:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: TD-381: teoria formado frio",
+      "quando": "2026-12-23T07:58:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: docs(td-256): ficha parcial da IT 13/2026 do CBPMESP — pressurização de escada de segurança",
       "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/86"
+      "link": "https://github.com/SamAlencar/tek-docs/pull/289"
     },
     {
-      "quando": "2026-12-22T23:42:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: TD-380: teoria apoio",
+      "quando": "2026-12-23T07:58:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: docs(td-268): ficha parcial IT 17/2026 brigada de incêndio (LEG-CBPMESP-027)",
       "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/85"
+      "link": "https://github.com/SamAlencar/tek-docs/pull/278"
     },
     {
-      "quando": "2026-12-22T23:40:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: TD-125: ficha nbr-5419-3",
+      "quando": "2026-12-23T07:58:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: docs(legislacao): TD-267 ficha parcial — CBPMESP IT 16/2026 — Gerenciamento de riscos de incêndio",
       "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/84"
+      "link": "https://github.com/SamAlencar/tek-docs/pull/290"
     },
     {
-      "quando": "2026-12-22T23:31:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: TD-124: ficha nbr-5419-2",
+      "quando": "2026-12-23T07:56:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: docs(legislacao): TD-266 ficha parcial — CBPMESP IT 15 — Parte 9/2026 — Controle de fumaça — Situações específicas em subsolos e edificações sem janelas",
       "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/83"
+      "link": "https://github.com/SamAlencar/tek-docs/pull/288"
     },
     {
-      "quando": "2026-12-22T23:27:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: TD-123: ficha nbr-5419-1",
+      "quando": "2026-12-23T07:56:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: docs(td-255): ficha parcial da IT 12/2026 do CBPMESP — centros esportivos e de exibição e ocupações temporárias",
       "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/82"
+      "link": "https://github.com/SamAlencar/tek-docs/pull/287"
     },
     {
-      "quando": "2026-12-22T23:22:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: TD-379: teoria emendas",
+      "quando": "2026-12-23T07:55:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: docs(legislacao): TD-265 ficha parcial — CBPMESP IT 15 — Parte 8/2026 — Controle de fumaça — Aspectos de segurança",
       "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/81"
+      "link": "https://github.com/SamAlencar/tek-docs/pull/286"
     },
     {
-      "quando": "2026-12-22T23:18:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: TD-378: teoria soldas",
+      "quando": "2026-12-23T07:54:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: docs(td-254): ficha parcial da IT 11/2026 do CBPMESP — saídas de emergência",
       "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/80"
+      "link": "https://github.com/SamAlencar/tek-docs/pull/285"
     }
   ],
   "links": [

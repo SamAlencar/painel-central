@@ -7,7 +7,7 @@
     "nome": "Eng/Tek",
     "papel": "Engenharia: cálculo, documento, modelo e estúdio"
   },
-  "resumo": "Tekto Calc — 127 de 246 tarefas concluídas (51,6%). 7 dúvidas de backlog abertas.",
+  "resumo": "Tekto Calc — 129 de 248 tarefas concluídas (52%). 7 dúvidas de backlog abertas.",
   "exemplo": false,
   "fonte": {
     "tipo": "github",
@@ -15,9 +15,9 @@
   },
   "status": "saudavel",
   "saude": {
-    "motivo": "Entrega em 22/12/2026."
+    "motivo": "Entrega em 23/12/2026."
   },
-  "atualizado_em": "2026-12-22T21:58:00-03:00",
+  "atualizado_em": "2026-12-23T07:45:00-03:00",
   "projetos": [
     {
       "id": "calc",
@@ -27,20 +27,20 @@
       "descricao": "Rotinas de cálculo de engenharia em Python",
       "status": "ativo",
       "saude": "saudavel",
-      "saude_motivo": "Entrega em 22/12/2026.",
+      "saude_motivo": "Entrega em 23/12/2026.",
       "progresso": {
-        "feitos": 127,
-        "total": 246,
-        "percentual": 51.6
+        "feitos": 129,
+        "total": 248,
+        "percentual": 52.0
       },
-      "ultima_atividade": "2026-12-22T21:58:00-03:00",
+      "ultima_atividade": "2026-12-23T07:45:00-03:00",
       "nota": "Ritmo planejado: 1 tarefa/dia. Previsão de término: 2027-04-21.",
       "frentes": [
         {
           "nome": "Lacunas da fila urgente (decisão do Samuel, 22/12/2026)",
-          "feitos": 18,
-          "total": 80,
-          "percentual": 22.5
+          "feitos": 19,
+          "total": 81,
+          "percentual": 23.5
         },
         {
           "nome": "Urgente — estruturas (decisão do Samuel, 22/12/2026)",
@@ -142,7 +142,7 @@
     {
       "nome": "Backlog do Tekto Calc",
       "frequencia": "diária",
-      "ultima_execucao": "2026-12-22T21:58:00-03:00",
+      "ultima_execucao": "2026-12-23T07:45:00-03:00",
       "status": "em_dia",
       "nota": "1 tarefa/dia"
     }
