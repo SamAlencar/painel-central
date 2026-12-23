@@ -7,7 +7,7 @@
     "nome": "Eng/Tek",
     "papel": "Engenharia: cálculo, documento, modelo e estúdio"
   },
-  "resumo": "Tekto Calc — 129 de 248 tarefas concluídas (52%). 7 dúvidas de backlog abertas.",
+  "resumo": "Tekto Calc — 137 de 253 tarefas concluídas (54,2%). 7 dúvidas de backlog abertas.",
   "exemplo": false,
   "fonte": {
     "tipo": "github",
@@ -17,7 +17,7 @@
   "saude": {
     "motivo": "Entrega em 23/12/2026."
   },
-  "atualizado_em": "2026-12-23T07:45:00-03:00",
+  "atualizado_em": "2026-12-23T14:59:00-03:00",
   "projetos": [
     {
       "id": "calc",
@@ -29,18 +29,18 @@
       "saude": "saudavel",
       "saude_motivo": "Entrega em 23/12/2026.",
       "progresso": {
-        "feitos": 129,
-        "total": 248,
-        "percentual": 52.0
+        "feitos": 137,
+        "total": 253,
+        "percentual": 54.2
       },
-      "ultima_atividade": "2026-12-23T07:45:00-03:00",
-      "nota": "Ritmo planejado: 1 tarefa/dia. Previsão de término: 2027-04-21.",
+      "ultima_atividade": "2026-12-23T14:59:00-03:00",
+      "nota": "Ritmo planejado: 1 tarefa/dia. Previsão de término: 2027-04-18.",
       "frentes": [
         {
           "nome": "Lacunas da fila urgente (decisão do Samuel, 22/12/2026)",
-          "feitos": 19,
+          "feitos": 22,
           "total": 81,
-          "percentual": 23.5
+          "percentual": 27.2
         },
         {
           "nome": "Urgente — estruturas (decisão do Samuel, 22/12/2026)",
@@ -133,7 +133,7 @@
     {
       "id": "calc-previsao",
       "titulo": "Previsão de término no ritmo planejado — Tekto Calc",
-      "data": "2027-04-21",
+      "data": "2027-04-18",
       "projeto_id": "calc",
       "tipo": "previsao"
     }
@@ -142,7 +142,7 @@
     {
       "nome": "Backlog do Tekto Calc",
       "frequencia": "diária",
-      "ultima_execucao": "2026-12-23T07:45:00-03:00",
+      "ultima_execucao": "2026-12-23T14:59:00-03:00",
       "status": "em_dia",
       "nota": "1 tarefa/dia"
     }
@@ -219,7 +219,14 @@
       "link": null
     }
   ],
-  "atividade": [],
+  "atividade": [
+    {
+      "quando": "2026-12-23T14:59:00-03:00",
+      "resumo": "Mesclou em Tekto Calc: feat(aco): cantoneira por uma aba acima de L/rx=80 e soldada (TC-211)",
+      "projeto_id": "calc",
+      "link": "https://github.com/SamAlencar/tek-calc/pull/127"
+    }
+  ],
   "links": [
     {
       "rotulo": "Tekto Calc",
