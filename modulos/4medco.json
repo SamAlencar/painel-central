@@ -7,76 +7,18 @@
     "nome": "Bil",
     "papel": "Produtos e operação da 4med.co"
   },
-  "resumo": "Repositório ativo: 4medco-base-conhecimento. 10 de 18 tarefas da etapa 4 concluídas (55,6%). Em espera: 4medco-med-hub, 4medco-platform, 4medco-website.",
+  "resumo": "Repositórios visíveis: 4medco-platform, 4medco-website. Entram só metadados e títulos de commits já filtrados; arquivos e issues não entram no painel.",
   "exemplo": false,
   "fonte": {
     "tipo": "github",
-    "detalhe": "API do GitHub: checklist planejamento/etapa4-plano.md de 4medco-base-conhecimento (só contagem e títulos curtos filtrados) e metadados dos demais repositórios."
+    "detalhe": "Listagem da API do GitHub. Conteúdo de arquivo não é lido nesta frente; títulos de commit passam pelo filtro público."
   },
-  "status": "saudavel",
+  "status": "parado",
   "saude": {
-    "motivo": "Último push em 23/12/2026."
+    "motivo": "Saúde pelo push mais recente (17/02/2026)."
   },
-  "atualizado_em": "2026-12-24T17:44:34+00:00",
+  "atualizado_em": "2026-02-17T02:37:06+00:00",
   "projetos": [
-    {
-      "id": "4medco-base-conhecimento",
-      "nome": "4medco-base-conhecimento",
-      "repo": "SamAlencar/4medco-base-conhecimento",
-      "url": "https://github.com/SamAlencar/4medco-base-conhecimento",
-      "descricao": "Base de conhecimento e planejamento do 4med.co (med-hub): escopo, funcionalidades, MCPs e conteúdo contábil/jurídico",
-      "status": "ativo",
-      "saude": "saudavel",
-      "saude_motivo": "Último push em 23/12/2026.",
-      "progresso": {
-        "feitos": 10,
-        "total": 18,
-        "percentual": 55.6
-      },
-      "ultima_atividade": "2026-12-23T22:43:28+00:00",
-      "nota": "Progresso do checklist planejamento/etapa4-plano.md (uma tarefa por dia útil).",
-      "frentes": [
-        {
-          "nome": "Etapa 4",
-          "feitos": 10,
-          "total": 18,
-          "percentual": 55.6
-        }
-      ],
-      "destaques": [
-        {
-          "id": "T11",
-          "texto": "T11 (ter 03/11): IRPF do médico, carnê-leão e Livro-Caixa"
-        },
-        {
-          "id": "T12",
-          "texto": "T12 (qua 04/11): Obrigações acessórias e calendário fiscal"
-        },
-        {
-          "id": "T13",
-          "texto": "T13 (qui 05/11): Reforma tributária: IBS/CBS (LC 214/2025)"
-        },
-        {
-          "id": "T14",
-          "texto": "T14 (sex 06/11): Checklist de abertura de PJ médica"
-        }
-      ]
-    },
-    {
-      "id": "4medco-med-hub",
-      "nome": "4medco-med-hub",
-      "repo": "SamAlencar/4medco-med-hub",
-      "url": "https://github.com/SamAlencar/4medco-med-hub",
-      "descricao": "med-hub (4med.co): piloto interno da VTX, refeito do zero (ver vtx-core/projects/med-hub)",
-      "status": "pausado",
-      "saude": "planejado",
-      "saude_motivo": "Em espera. Último push em 24/12/2026.",
-      "progresso": null,
-      "ultima_atividade": "2026-12-24T17:44:34+00:00",
-      "nota": "Em espera; só metadados.",
-      "frentes": [],
-      "destaques": []
-    },
     {
       "id": "4medco-platform",
       "nome": "4medco-platform",
@@ -113,54 +55,6 @@
   "aguardando_samuel": [],
   "atividade": [
     {
-      "quando": "2026-12-24T17:44:34+00:00",
-      "resumo": "4medco-med-hub: feat(vtx): pasta vtx/ inicial para a plataforma de acompanhamento (#10)",
-      "projeto_id": "4medco-med-hub",
-      "link": "https://github.com/SamAlencar/4medco-med-hub"
-    },
-    {
-      "quando": "2026-12-24T13:05:47+00:00",
-      "resumo": "4medco-med-hub: Merge pull request #11 from SamAlencar/feat/ci-runner-local",
-      "projeto_id": "4medco-med-hub",
-      "link": "https://github.com/SamAlencar/4medco-med-hub"
-    },
-    {
-      "quando": "2026-12-24T00:04:49+00:00",
-      "resumo": "4medco-med-hub: ci: usar runner self-hosted local (conta do GitHub sem minutos de Actions)",
-      "projeto_id": "4medco-med-hub",
-      "link": "https://github.com/SamAlencar/4medco-med-hub"
-    },
-    {
-      "quando": "2026-12-19T10:29:03+00:00",
-      "resumo": "4medco-med-hub: Merge pull request #9 from SamAlencar/vtx-030-preview-sintetico-2026-12-19",
-      "projeto_id": "4medco-med-hub",
-      "link": "https://github.com/SamAlencar/4medco-med-hub"
-    },
-    {
-      "quando": "2026-12-19T10:15:27+00:00",
-      "resumo": "4medco-med-hub: VTX-030: revisao - preview nao cria cliente Supabase real",
-      "projeto_id": "4medco-med-hub",
-      "link": "https://github.com/SamAlencar/4medco-med-hub"
-    },
-    {
-      "quando": "2026-10-30T12:22:06+00:00",
-      "resumo": "4medco-base-conhecimento: Etapa 4, T10: NFS-e de plantão e retenções (Emissor Nacional obrigatório para o Simples a partir de 01/11/2026, código 04.01.01; IRRF 1,5%, CSRF 4,65%, INSS 11% na cessão e dispensas do art. 115 da I…",
-      "projeto_id": "4medco-base-conhecimento",
-      "link": "https://github.com/SamAlencar/4medco-base-conhecimento"
-    },
-    {
-      "quando": "2026-10-29T12:11:22+00:00",
-      "resumo": "4medco-base-conhecimento: Etapa 4, T09: tabelas estruturadas do Lucro Presumido, INSS 2026, IRRF 2026, dividendos 2026 e ISS municipal (SP, DF, BH, RJ, Curitiba, Porto Alegre); glossário 84 termos",
-      "projeto_id": "4medco-base-conhecimento",
-      "link": "https://github.com/SamAlencar/4medco-base-conhecimento"
-    },
-    {
-      "quando": "2026-10-26T12:09:42+00:00",
-      "resumo": "4medco-base-conhecimento: Etapa 4, T06: ISS e sociedade uniprofissional (STF Tema 918 confirmado, STJ Tema 1.323, SP/DF/BH 2026); glossário 66 termos",
-      "projeto_id": "4medco-base-conhecimento",
-      "link": "https://github.com/SamAlencar/4medco-base-conhecimento"
-    },
-    {
       "quando": "2026-02-17T02:36:30+00:00",
       "resumo": "4medco-platform: chore: admin settings, secrets, Cloudflare/Gemini cards, Edge Functions e migrations",
       "projeto_id": "4medco-platform",
@@ -183,17 +77,45 @@
       "resumo": "4medco-platform: feat: implementar sistema unificado de assinaturas de seguros e melhorias",
       "projeto_id": "4medco-platform",
       "link": "https://github.com/SamAlencar/4medco-platform"
+    },
+    {
+      "quando": "2026-01-02T17:47:33+00:00",
+      "resumo": "4medco-platform: feat: melhorias de responsividade mobile e ajustes de UI - Ajustes de responsividade para mobile em cards, botões e componentes - Melhorias na topbar mobile com logo como botão - Ajustes em component…",
+      "projeto_id": "4medco-platform",
+      "link": "https://github.com/SamAlencar/4medco-platform"
+    },
+    {
+      "quando": "2025-12-19T03:34:54+00:00",
+      "resumo": "4medco-website: feat: implementar pÃ¡ginas pÃºblicas e roteamento",
+      "projeto_id": "4medco-website",
+      "link": "https://github.com/SamAlencar/4medco-website"
+    },
+    {
+      "quando": "2025-12-19T03:34:43+00:00",
+      "resumo": "4medco-website: feat: adicionar componentes pÃºblicos do website",
+      "projeto_id": "4medco-website",
+      "link": "https://github.com/SamAlencar/4medco-website"
+    },
+    {
+      "quando": "2025-12-19T03:34:39+00:00",
+      "resumo": "4medco-website: feat: adicionar serviÃ§o Stripe para checkout",
+      "projeto_id": "4medco-website",
+      "link": "https://github.com/SamAlencar/4medco-website"
+    },
+    {
+      "quando": "2025-12-19T03:34:35+00:00",
+      "resumo": "4medco-website: chore: adicionar componentes UI base (toast, sonner)",
+      "projeto_id": "4medco-website",
+      "link": "https://github.com/SamAlencar/4medco-website"
+    },
+    {
+      "quando": "2025-12-19T03:34:30+00:00",
+      "resumo": "4medco-website: chore: adicionar utilitÃ¡rios e bibliotecas compartilhadas",
+      "projeto_id": "4medco-website",
+      "link": "https://github.com/SamAlencar/4medco-website"
     }
   ],
   "links": [
-    {
-      "rotulo": "4medco-base-conhecimento",
-      "url": "https://github.com/SamAlencar/4medco-base-conhecimento"
-    },
-    {
-      "rotulo": "4medco-med-hub",
-      "url": "https://github.com/SamAlencar/4medco-med-hub"
-    },
     {
       "rotulo": "4medco-platform",
       "url": "https://github.com/SamAlencar/4medco-platform"
@@ -204,6 +126,6 @@
     }
   ],
   "avisos": [
-    "Só entram contagem e títulos de tarefa filtrados. Esta frente não leva valor, cliente nem conteúdo interno."
+    "Issues e arquivos não são lidos. Esta frente não leva valor, cliente nem conteúdo interno."
   ]
 }
