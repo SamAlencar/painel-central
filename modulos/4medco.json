@@ -17,7 +17,7 @@
   "saude": {
     "motivo": "Último push em 23/12/2026."
   },
-  "atualizado_em": "2026-12-23T22:43:28+00:00",
+  "atualizado_em": "2026-12-24T00:07:54+00:00",
   "projetos": [
     {
       "id": "4medco-base-conhecimento",
@@ -70,9 +70,9 @@
       "descricao": "med-hub (4med.co): piloto interno da VTX, refeito do zero (ver vtx-core/projects/med-hub)",
       "status": "pausado",
       "saude": "planejado",
-      "saude_motivo": "Em espera. Último push em 23/12/2026.",
+      "saude_motivo": "Em espera. Último push em 24/12/2026.",
       "progresso": null,
-      "ultima_atividade": "2026-12-23T22:42:04+00:00",
+      "ultima_atividade": "2026-12-24T00:07:54+00:00",
       "nota": "Em espera; só metadados.",
       "frentes": [],
       "destaques": []

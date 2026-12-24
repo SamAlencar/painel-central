@@ -74,23 +74,23 @@ Dúvida aberta no backlog não é, sozinha, uma aprovação formal. Itens de mó
 
 ### Tekto Calc · Eng/Tek · saudável
 
-Tekto Calc — 144 de 257 tarefas concluídas (56%). 7 dúvidas de backlog abertas.
+Tekto Calc — 157 de 262 tarefas concluídas (59,9%). 7 dúvidas de backlog abertas.
 
-Fonte: github. Atualizado em: 23/12/2026.
+Fonte: github. Atualizado em: 24/12/2026.
 
-Entrega em 23/12/2026.
+Entrega em 24/12/2026.
 
 | Projeto | Saúde | Progresso | Última atividade |
 | --- | --- | --- | --- |
-| Tekto Calc | saudável | 144/257 (56%) | 23/12/2026 |
+| Tekto Calc | saudável | 157/262 (59,9%) | 24/12/2026 |
 
 Rotinas:
 
-- Backlog do Tekto Calc — diária — última 23/12/2026 — em dia
+- Backlog do Tekto Calc — diária — última 24/12/2026 — em dia
 
 Prazos:
 
-- 15/04/2027 — Previsão de término no ritmo planejado — Tekto Calc
+- 08/04/2027 — Previsão de término no ritmo planejado — Tekto Calc
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 1 trechos omitidos pelo filtro público.
@@ -113,7 +113,7 @@ Rotinas:
 
 Prazos:
 
-- 14/04/2027 — Previsão de término no ritmo planejado — Tekto Docs
+- 15/04/2027 — Previsão de término no ritmo planejado — Tekto Docs
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 1 trechos omitidos pelo filtro público.
@@ -136,7 +136,7 @@ Rotinas:
 
 Prazos:
 
-- 14/03/2027 — Previsão de término no ritmo planejado — Tekto Model
+- 15/03/2027 — Previsão de término no ritmo planejado — Tekto Model
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 1 trechos omitidos pelo filtro público.
@@ -159,7 +159,7 @@ Rotinas:
 
 Prazos:
 
-- 04/02/2027 — Previsão de término no ritmo planejado — Tekto Studio
+- 05/02/2027 — Previsão de término no ritmo planejado — Tekto Studio
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 1 trechos omitidos pelo filtro público.
@@ -182,7 +182,7 @@ Rotinas:
 
 Prazos:
 
-- 02/04/2027 — Previsão de término no ritmo planejado — Tek Team
+- 03/04/2027 — Previsão de término no ritmo planejado — Tek Team
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 1 trechos omitidos pelo filtro público.
@@ -205,7 +205,7 @@ Rotinas:
 
 Prazos:
 
-- 03/03/2027 — Previsão de término no ritmo planejado — Tek Hunter
+- 04/03/2027 — Previsão de término no ritmo planejado — Tek Hunter
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 1 trechos omitidos pelo filtro público.
@@ -228,7 +228,7 @@ Rotinas:
 
 Prazos:
 
-- 15/01/2027 — Previsão de término no ritmo planejado — Tek Catalog
+- 16/01/2027 — Previsão de término no ritmo planejado — Tek Catalog
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 1 trechos omitidos pelo filtro público.
@@ -251,7 +251,7 @@ Rotinas:
 
 Prazos:
 
-- 01/02/2027 — Previsão de término no ritmo planejado — Tek Token
+- 02/02/2027 — Previsão de término no ritmo planejado — Tek Token
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 1 trechos omitidos pelo filtro público.
@@ -278,14 +278,14 @@ Rotinas:
 
 Repositório ativo: 4medco-base-conhecimento. 10 de 18 tarefas da etapa 4 concluídas (55,6%). Em espera: 4medco-med-hub, 4medco-platform, 4medco-website.
 
-Fonte: github. Atualizado em: 23/12/2026.
+Fonte: github. Atualizado em: 24/12/2026.
 
 Último push em 23/12/2026.
 
 | Projeto | Saúde | Progresso | Última atividade |
 | --- | --- | --- | --- |
 | 4medco-base-conhecimento | saudável | 10/18 (55,6%) | 23/12/2026 |
-| 4medco-med-hub | planejado | sem contagem | 23/12/2026 |
+| 4medco-med-hub | planejado | sem contagem | 24/12/2026 |
 | 4medco-platform | planejado | sem contagem | 17/02/2026 |
 | 4medco-website | planejado | sem contagem | 26/12/2025 |
 
