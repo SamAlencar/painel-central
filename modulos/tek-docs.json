@@ -15,9 +15,9 @@
   },
   "status": "saudavel",
   "saude": {
-    "motivo": "Entrega em 23/12/2026."
+    "motivo": "Entrega em 24/12/2026."
   },
-  "atualizado_em": "2026-12-23T23:44:00-03:00",
+  "atualizado_em": "2026-12-24T07:34:00-03:00",
   "projetos": [
     {
       "id": "docs",
@@ -27,13 +27,13 @@
       "descricao": "Memoriais, especificações, laudos e fichas técnicas",
       "status": "ativo",
       "saude": "saudavel",
-      "saude_motivo": "Entrega em 23/12/2026.",
+      "saude_motivo": "Entrega em 24/12/2026.",
       "progresso": {
         "feitos": 387,
         "total": 499,
         "percentual": 77.6
       },
-      "ultima_atividade": "2026-12-23T23:44:00-03:00",
+      "ultima_atividade": "2026-12-24T07:34:00-03:00",
       "nota": "Ritmo planejado: 1 tarefa/dia. Previsão de término: 2027-04-15.",
       "frentes": [
         {
@@ -142,7 +142,7 @@
     {
       "nome": "Backlog do Tekto Docs",
       "frequencia": "diária",
-      "ultima_execucao": "2026-12-23T23:44:00-03:00",
+      "ultima_execucao": "2026-12-24T07:34:00-03:00",
       "status": "em_dia",
       "nota": "1 tarefa/dia"
     }
@@ -851,16 +851,16 @@
   ],
   "atividade": [
     {
-      "quando": "2026-12-23T23:44:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: docs(indices): listar documentos sinteticos da TD-212 nos indices das pastas",
+      "quando": "2026-12-24T07:34:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: docs(teoria): tabelas das seções 7 e 8 do modelo no documento em bullet, com guarda no validador",
       "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/525"
+      "link": "https://github.com/SamAlencar/tek-docs/pull/538"
     },
     {
-      "quando": "2026-12-23T22:52:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: docs(registro): corrige referencias desatualizadas pos-fechamento",
+      "quando": "2026-12-24T06:54:00-03:00",
+      "resumo": "Mesclou em Tekto Docs: docs: fecha laudo e material com a seção Pendências do modelo",
       "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/524"
+      "link": "https://github.com/SamAlencar/tek-docs/pull/537"
     }
   ],
   "links": [

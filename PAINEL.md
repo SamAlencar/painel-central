@@ -74,7 +74,7 @@ Dúvida aberta no backlog não é, sozinha, uma aprovação formal. Itens de mó
 
 ### Tekto Calc · Eng/Tek · saudável
 
-Tekto Calc — 157 de 262 tarefas concluídas (59,9%). 7 dúvidas de backlog abertas.
+Tekto Calc — 192 de 268 tarefas concluídas (71,6%). 7 dúvidas de backlog abertas.
 
 Fonte: github. Atualizado em: 24/12/2026.
 
@@ -82,7 +82,7 @@ Entrega em 24/12/2026.
 
 | Projeto | Saúde | Progresso | Última atividade |
 | --- | --- | --- | --- |
-| Tekto Calc | saudável | 157/262 (59,9%) | 24/12/2026 |
+| Tekto Calc | saudável | 192/268 (71,6%) | 24/12/2026 |
 
 Rotinas:
 
@@ -90,7 +90,7 @@ Rotinas:
 
 Prazos:
 
-- 08/04/2027 — Previsão de término no ritmo planejado — Tekto Calc
+- 10/03/2027 — Previsão de término no ritmo planejado — Tekto Calc
 
 > Cada projeto mostra no máximo 12 frentes, as de maior volume.
 > 1 trechos omitidos pelo filtro público.
@@ -99,17 +99,17 @@ Prazos:
 
 Tekto Docs — 387 de 499 tarefas concluídas (77,6%). 70 dúvidas de backlog abertas.
 
-Fonte: github. Atualizado em: 23/12/2026.
+Fonte: github. Atualizado em: 24/12/2026.
 
-Entrega em 23/12/2026.
+Entrega em 24/12/2026.
 
 | Projeto | Saúde | Progresso | Última atividade |
 | --- | --- | --- | --- |
-| Tekto Docs | saudável | 387/499 (77,6%) | 23/12/2026 |
+| Tekto Docs | saudável | 387/499 (77,6%) | 24/12/2026 |
 
 Rotinas:
 
-- Backlog do Tekto Docs — diária — última 23/12/2026 — em dia
+- Backlog do Tekto Docs — diária — última 24/12/2026 — em dia
 
 Prazos:
 

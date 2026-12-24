@@ -7,7 +7,7 @@
     "nome": "Eng/Tek",
     "papel": "Engenharia: cálculo, documento, modelo e estúdio"
   },
-  "resumo": "Tekto Calc — 157 de 262 tarefas concluídas (59,9%). 7 dúvidas de backlog abertas.",
+  "resumo": "Tekto Calc — 192 de 268 tarefas concluídas (71,6%). 7 dúvidas de backlog abertas.",
   "exemplo": false,
   "fonte": {
     "tipo": "github",
@@ -17,7 +17,7 @@
   "saude": {
     "motivo": "Entrega em 24/12/2026."
   },
-  "atualizado_em": "2026-12-24T00:36:00-03:00",
+  "atualizado_em": "2026-12-24T08:14:00-03:00",
   "projetos": [
     {
       "id": "calc",
@@ -29,18 +29,18 @@
       "saude": "saudavel",
       "saude_motivo": "Entrega em 24/12/2026.",
       "progresso": {
-        "feitos": 157,
-        "total": 262,
-        "percentual": 59.9
+        "feitos": 192,
+        "total": 268,
+        "percentual": 71.6
       },
-      "ultima_atividade": "2026-12-24T00:36:00-03:00",
-      "nota": "Ritmo planejado: 1 tarefa/dia. Previsão de término: 2027-04-08.",
+      "ultima_atividade": "2026-12-24T08:14:00-03:00",
+      "nota": "Ritmo planejado: 1 tarefa/dia. Previsão de término: 2027-03-10.",
       "frentes": [
         {
           "nome": "Lacunas da fila urgente (decisão do Samuel, 22/12/2026)",
-          "feitos": 33,
+          "feitos": 57,
           "total": 81,
-          "percentual": 40.7
+          "percentual": 70.4
         },
         {
           "nome": "Urgente — estruturas (decisão do Samuel, 22/12/2026)",
@@ -50,21 +50,21 @@
         },
         {
           "nome": "Concreto armado",
-          "feitos": 20,
+          "feitos": 22,
           "total": 22,
-          "percentual": 90.9
+          "percentual": 100.0
+        },
+        {
+          "nome": "Lacuna integrada de ligações parafusadas (branch feat/ligacoes-metalicas-parafu…",
+          "feitos": 21,
+          "total": 21,
+          "percentual": 100.0
         },
         {
           "nome": "Normas internacionais (comparativos)",
           "feitos": 0,
           "total": 15,
           "percentual": 0.0
-        },
-        {
-          "nome": "Lacuna integrada de ligações parafusadas (branch feat/ligacoes-metalicas-parafu…",
-          "feitos": 15,
-          "total": 15,
-          "percentual": 100.0
         },
         {
           "nome": "SPDA",
@@ -111,20 +111,20 @@
       ],
       "destaques": [
         {
-          "id": "TC-020",
-          "texto": "Diagrama retangular do grupo II"
-        },
-        {
-          "id": "TC-047",
-          "texto": "Verificação da flexão pelo diagrama parábola-retângulo"
-        },
-        {
           "id": "TC-041",
           "texto": "API mínima com endpoint de flexão simples"
         },
         {
           "id": "TC-042",
           "texto": "Contrato JSON de entrada e saída"
+        },
+        {
+          "id": "TC-043",
+          "texto": "Servidor MCP com o catálogo de cálculos"
+        },
+        {
+          "id": "TC-044",
+          "texto": "Adaptador pyRevit da viga selecionada"
         }
       ]
     }
@@ -133,7 +133,7 @@
     {
       "id": "calc-previsao",
       "titulo": "Previsão de término no ritmo planejado — Tekto Calc",
-      "data": "2027-04-08",
+      "data": "2027-03-10",
       "projeto_id": "calc",
       "tipo": "previsao"
     }
@@ -142,7 +142,7 @@
     {
       "nome": "Backlog do Tekto Calc",
       "frequencia": "diária",
-      "ultima_execucao": "2026-12-24T00:36:00-03:00",
+      "ultima_execucao": "2026-12-24T08:14:00-03:00",
       "status": "em_dia",
       "nota": "1 tarefa/dia"
     }
@@ -221,64 +221,64 @@
   ],
   "atividade": [
     {
-      "quando": "2026-12-24T00:36:00-03:00",
-      "resumo": "Mesclou em Tekto Calc: feat(aco): catálogo interno declarado de materiais do formado a frio (TC-163)",
+      "quando": "2026-12-24T08:14:00-03:00",
+      "resumo": "Mesclou em Tekto Calc: feat(fundacoes): efeito de grupo e recalques do bloco sobre estacas (TC-168)",
       "projeto_id": "calc",
-      "link": "https://github.com/SamAlencar/tek-calc/pull/155"
+      "link": "https://github.com/SamAlencar/tek-calc/pull/196"
     },
     {
-      "quando": "2026-12-24T00:32:00-03:00",
-      "resumo": "Mesclou em Tekto Calc: feat(aco): borda mínima da Tabela 16 informada substituível (TC-160)",
+      "quando": "2026-12-24T08:08:00-03:00",
+      "resumo": "Mesclou em Tekto Calc: feat(agentes): casos de teste de engenharia para avaliar a IA (TC-128)",
       "projeto_id": "calc",
-      "link": "https://github.com/SamAlencar/tek-calc/pull/154"
+      "link": "https://github.com/SamAlencar/tek-calc/pull/195"
     },
     {
-      "quando": "2026-12-24T00:23:00-03:00",
-      "resumo": "Mesclou em Tekto Calc: feat(aco): tensao resistente do apoio e atrito pelo padrao declarado (TC-223)",
+      "quando": "2026-12-24T08:03:00-03:00",
+      "resumo": "Mesclou em Tekto Calc: feat(concreto): flecha de viga em outros vínculos e cargas (TC-192)",
       "projeto_id": "calc",
-      "link": "https://github.com/SamAlencar/tek-calc/pull/153"
+      "link": "https://github.com/SamAlencar/tek-calc/pull/194"
     },
     {
-      "quando": "2026-12-24T00:19:00-03:00",
-      "resumo": "Mesclou em Tekto Calc: feat(eletrica): resistencia de aterramento BT por hastes verticais (TC-260)",
+      "quando": "2026-12-24T07:59:00-03:00",
+      "resumo": "Mesclou em Tekto Calc: docs(agentes): catálogo documentado gerado das ferramentas (TC-127)",
       "projeto_id": "calc",
-      "link": "https://github.com/SamAlencar/tek-calc/pull/151"
+      "link": "https://github.com/SamAlencar/tek-calc/pull/191"
     },
     {
-      "quando": "2026-12-24T00:14:00-03:00",
-      "resumo": "Mesclou em Tekto Calc: feat(aco): limites adicionais e combinacao do auto-atarraxante formado a frio (TC-164)",
+      "quando": "2026-12-24T07:54:00-03:00",
+      "resumo": "Mesclou em Tekto Calc: feat(fundacoes): bloco flexível armado como viga (TC-172)",
       "projeto_id": "calc",
-      "link": "https://github.com/SamAlencar/tek-calc/pull/152"
+      "link": "https://github.com/SamAlencar/tek-calc/pull/193"
     },
     {
-      "quando": "2026-12-24T00:05:00-03:00",
-      "resumo": "Mesclou em Tekto Calc: feat(aco): tensão crítica distorcional calculada do Ue formado a frio (TC-226)",
+      "quando": "2026-12-24T07:52:00-03:00",
+      "resumo": "Mesclou em Tekto Calc: feat(aco): interação individual em grupos de parafusos formados a frio (TC-267)",
       "projeto_id": "calc",
-      "link": "https://github.com/SamAlencar/tek-calc/pull/149"
+      "link": "https://github.com/SamAlencar/tek-calc/pull/190"
     },
     {
-      "quando": "2026-12-23T23:59:00-03:00",
-      "resumo": "Mesclou em Tekto Calc: feat(aco): adequação declarada do enrijecedor de borda do Ue (TC-225)",
+      "quando": "2026-12-24T07:46:00-03:00",
+      "resumo": "Mesclou em Tekto Calc: feat(concreto): armadura de pele executável da viga (TC-186)",
       "projeto_id": "calc",
-      "link": "https://github.com/SamAlencar/tek-calc/pull/148"
+      "link": "https://github.com/SamAlencar/tek-calc/pull/192"
     },
     {
-      "quando": "2026-12-23T23:54:00-03:00",
-      "resumo": "Mesclou em Tekto Calc: feat(aco): momento fora do plano e redistribuição plástica do grupo de solda (TC-218)",
+      "quando": "2026-12-24T07:36:00-03:00",
+      "resumo": "Mesclou em Tekto Calc: feat(concreto): verificação da flexão pelo diagrama parábola-retângulo (TC-047)",
       "projeto_id": "calc",
-      "link": "https://github.com/SamAlencar/tek-calc/pull/150"
+      "link": "https://github.com/SamAlencar/tek-calc/pull/184"
     },
     {
-      "quando": "2026-12-23T23:47:00-03:00",
-      "resumo": "Mesclou em Tekto Calc: feat(aco): furo alargado e alongado na ligação parafusada (TC-216)",
+      "quando": "2026-12-24T07:30:00-03:00",
+      "resumo": "Mesclou em Tekto Calc: feat(mcp): esquema JSON estável versionado das ferramentas (TC-126)",
       "projeto_id": "calc",
-      "link": "https://github.com/SamAlencar/tek-calc/pull/147"
+      "link": "https://github.com/SamAlencar/tek-calc/pull/185"
     },
     {
-      "quando": "2026-12-23T23:02:00-03:00",
-      "resumo": "Mesclou em Tekto Calc: feat(eletrica): seletividade entre dois dispositivos de proteção BT em série (TC-259)",
+      "quando": "2026-12-24T07:10:00-03:00",
+      "resumo": "Mesclou em Tekto Calc: feat(concreto): diagrama retangular do grupo II na flexao retangular (TC-020)",
       "projeto_id": "calc",
-      "link": "https://github.com/SamAlencar/tek-calc/pull/146"
+      "link": "https://github.com/SamAlencar/tek-calc/pull/182"
     }
   ],
   "links": [
