@@ -17,7 +17,7 @@
   "saude": {
     "motivo": "Último push em 23/12/2026."
   },
-  "atualizado_em": "2026-12-24T00:07:54+00:00",
+  "atualizado_em": "2026-12-24T17:44:34+00:00",
   "projetos": [
     {
       "id": "4medco-base-conhecimento",
@@ -72,7 +72,7 @@
       "saude": "planejado",
       "saude_motivo": "Em espera. Último push em 24/12/2026.",
       "progresso": null,
-      "ultima_atividade": "2026-12-24T00:07:54+00:00",
+      "ultima_atividade": "2026-12-24T17:44:34+00:00",
       "nota": "Em espera; só metadados.",
       "frentes": [],
       "destaques": []
@@ -113,6 +113,24 @@
   "aguardando_samuel": [],
   "atividade": [
     {
+      "quando": "2026-12-24T17:44:34+00:00",
+      "resumo": "4medco-med-hub: feat(vtx): pasta vtx/ inicial para a plataforma de acompanhamento (#10)",
+      "projeto_id": "4medco-med-hub",
+      "link": "https://github.com/SamAlencar/4medco-med-hub"
+    },
+    {
+      "quando": "2026-12-24T13:05:47+00:00",
+      "resumo": "4medco-med-hub: Merge pull request #11 from SamAlencar/feat/ci-runner-local",
+      "projeto_id": "4medco-med-hub",
+      "link": "https://github.com/SamAlencar/4medco-med-hub"
+    },
+    {
+      "quando": "2026-12-24T00:04:49+00:00",
+      "resumo": "4medco-med-hub: ci: usar runner self-hosted local (conta do GitHub sem minutos de Actions)",
+      "projeto_id": "4medco-med-hub",
+      "link": "https://github.com/SamAlencar/4medco-med-hub"
+    },
+    {
       "quando": "2026-12-19T10:29:03+00:00",
       "resumo": "4medco-med-hub: Merge pull request #9 from SamAlencar/vtx-030-preview-sintetico-2026-12-19",
       "projeto_id": "4medco-med-hub",
@@ -121,24 +139,6 @@
     {
       "quando": "2026-12-19T10:15:27+00:00",
       "resumo": "4medco-med-hub: VTX-030: revisao - preview nao cria cliente Supabase real",
-      "projeto_id": "4medco-med-hub",
-      "link": "https://github.com/SamAlencar/4medco-med-hub"
-    },
-    {
-      "quando": "2026-12-19T10:00:33+00:00",
-      "resumo": "4medco-med-hub: VTX-030: preview estatico sintetico do incremento 1",
-      "projeto_id": "4medco-med-hub",
-      "link": "https://github.com/SamAlencar/4medco-med-hub"
-    },
-    {
-      "quando": "2026-12-19T09:41:25+00:00",
-      "resumo": "4medco-med-hub: Merge pull request #8 from SamAlencar/vtx-187-migracao-documentos-2026-12-19",
-      "projeto_id": "4medco-med-hub",
-      "link": "https://github.com/SamAlencar/4medco-med-hub"
-    },
-    {
-      "quando": "2026-12-19T09:38:39+00:00",
-      "resumo": "4medco-med-hub: VTX-187: migra documentos do produto do vtx-core",
       "projeto_id": "4medco-med-hub",
       "link": "https://github.com/SamAlencar/4medco-med-hub"
     },

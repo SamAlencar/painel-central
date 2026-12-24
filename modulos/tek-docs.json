@@ -849,20 +849,7 @@
       "link": null
     }
   ],
-  "atividade": [
-    {
-      "quando": "2026-12-24T07:34:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: docs(teoria): tabelas das seções 7 e 8 do modelo no documento em bullet, com guarda no validador",
-      "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/538"
-    },
-    {
-      "quando": "2026-12-24T06:54:00-03:00",
-      "resumo": "Mesclou em Tekto Docs: docs: fecha laudo e material com a seção Pendências do modelo",
-      "projeto_id": "docs",
-      "link": "https://github.com/SamAlencar/tek-docs/pull/537"
-    }
-  ],
+  "atividade": [],
   "links": [
     {
       "rotulo": "Tekto Docs",
